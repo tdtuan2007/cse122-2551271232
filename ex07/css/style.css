@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.khung-km {
+    width: 100%;
+    max-width: 860px;
+    background-color: #FFFFFF;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.khung-km header {
+    background-color: #C8102E;
+    color: #FFFFFF;
+    padding: 14px;
+    text-align: center;
+}
+
+.khung-km header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.dai-phu {
+    background-color: #FBE3E8;
+    color: #C8102E;
+    font-weight: 700;
+    padding: 7px;
+    text-align: center;
+}
+
+.noi-dung {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    gap: 24px;
+    padding: 24px 28px;
+}
+
+.vach-ngan {
+    background-color: #e0e0e0;
+}
+
+.cot-trai {
+    display: flow-root;
+}
+
+.anh-sp {
+    float: right;
+    width: 170px;
+    max-width: 100%;
+    margin: 0 0 12px 14px;
+}
+
+.noi-dung h2 {
+    color: #C8102E;
+    font-size: 16px;
+    margin: 0 0 8px;
+}
+
+.noi-dung ul {
+    margin: 0 0 16px;
+    padding-left: 20px;
+    line-height: 1.55;
+    font-size: 14px;
+    color: #222222;
+}
+
+.noi-dung ul:last-child {
+    margin-bottom: 0;
+}
+
+.noi-dung li {
+    margin-bottom: 6px;
+}
+
+@media (max-width: 700px) {
+    .noi-dung {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .vach-ngan {
+        height: 1px;
+        width: 100%;
+    }
+}

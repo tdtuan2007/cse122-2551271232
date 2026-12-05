@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #eef2f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222222;
+}
+
+.the-cv {
+    width: 100%;
+    max-width: 860px;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.cot-trai {
+    background: linear-gradient(180deg, #1565C0, #0d3f7a);
+    color: #FFFFFF;
+    padding: 32px 24px;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    background-color: #FFFFFF;
+    color: #1565C0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px;
+    font-weight: bold;
+    margin: 0 auto 16px;
+}
+
+.cot-trai h1 {
+    font-size: 22px;
+    text-align: center;
+    margin: 0 0 6px;
+}
+
+.chuc-danh {
+    text-align: center;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.88);
+    margin: 0 0 24px;
+}
+
+.lien-he {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 13.5px;
+    line-height: 1.9;
+}
+
+.cot-phai {
+    padding: 28px 32px;
+}
+
+.cot-phai h3 {
+    color: #1565C0;
+    font-size: 16px;
+    border-bottom: 2px solid #e3ebf5;
+    padding-bottom: 6px;
+    margin: 0 0 12px;
+}
+
+.cot-phai p {
+    margin: 0 0 20px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.cot-phai p:last-child {
+    margin-bottom: 0;
+}
+
+.ky-nang {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.ky-nang li {
+    background-color: #e8f1fc;
+    color: #1565C0;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.lien-ket a {
+    color: #1565C0;
+}
+
+@media (max-width: 720px) {
+    .the-cv {
+        grid-template-columns: 1fr;
+    }
+
+    .cot-phai {
+        padding: 24px 20px;
+    }
+}
