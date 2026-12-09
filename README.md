@@ -81,11 +81,11 @@ cd cse122-2551271232
 - **Cách 1 — Mở trực tiếp bằng trình duyệt:**
   Vào thư mục bài tập tương ứng (ví dụ `ex01/` đến `ex11/`) và nhấp đúp vào tệp `index.html` để mở bằng trình duyệt web bất kỳ (Chrome, Edge, Firefox...).
 - **Cách 2 — Mở bằng VS Code Live Server:**
-  1. Mở thư mục `cse122-2551271232` trong **Visual Studio Code**.
-  2. Cài đặt tiện ích mở rộng **Live Server** (nếu chưa có).
-  3. Mở tệp `index.html` trong thư mục bài tập muốn xem (ví dụ `ex01/index.html`) rồi nhấn **Go Live** ở thanh trạng thái hoặc chuột phải chọn **Open with Live Server**.
+  2.1. Mở thư mục `cse122-2551271232` trong **Visual Studio Code**.
+  2.2. Cài đặt tiện ích mở rộng **Live Server** (nếu chưa có).
+  2.3. Mở tệp `index.html` trong thư mục bài tập muốn xem (ví dụ `ex01/index.html`) rồi nhấn **Go Live** ở thanh trạng thái hoặc chuột phải chọn **Open with Live Server**.
 
-## Tác giả & Liên hệ
+## Tác giả
 
 - **Họ và tên:** Trịnh Đình Tuấn
 - **MSSV:** `2551271232`
