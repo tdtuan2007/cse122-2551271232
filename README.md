@@ -1,40 +1,92 @@
-# CSE122 - Web Development Exercises
+# CSE122 - Bài Tập Thực Hành Phát Triển Ứng Dụng Web Cơ Bản
 
-## Description
+## Mô tả
 
-This repository contains web development practice exercises (`ex01`–`ex11`) for the **CSE122** course, built with HTML and CSS.
-In particular, `ex01` implements the **"Bốn mùa"** poem page with styled layout, CSS custom properties, and responsive design.
+Kho lưu trữ này tổng hợp các bài tập thực hành của học phần **Phát triển ứng dụng Web cơ bản (CSE122)**, gồm 11 bài từ `ex01` đến `ex11` được xây dựng bằng HTML và CSS.
+Mỗi thư mục bài tập được tổ chức độc lập với tệp giao diện `index.html`, tệp định kiểu `css/style.css` và thư mục hình ảnh `images/` (đối với các bài có sử dụng tài nguyên ảnh).
 
-## Folder Structure
+## Cấu trúc thư mục
 
-```
+```text
 cse122-2551271232/
-├── ex01/        # "Bốn mùa" poem page (index.html, css/style.css)
-├── ex02/        # Exercise 02
-├── ex03/        # Exercise 03
-├── ex04/        # Exercise 04
-├── ex05/        # Exercise 05
-├── ex06/        # Exercise 06
-├── ex07/        # Exercise 07
-├── ex08/        # Exercise 08
-├── ex09/        # Exercise 09
-├── ex10/        # Exercise 10
-├── ex11/        # Exercise 11
+├── ex01/
+│   ├── css/
+│   │   └── style.css
+│   └── index.html
+├── ex02/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   └── index.html
+├── ex03/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   └── index.html
+├── ex04/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   └── index.html
+├── ex05/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   └── index.html
+├── ex06/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   └── index.html
+├── ex07/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   └── index.html
+├── ex08/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   └── index.html
+├── ex09/
+│   ├── css/
+│   │   └── style.css
+│   └── index.html
+├── ex10/
+│   ├── css/
+│   │   └── style.css
+│   └── index.html
+├── ex11/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   └── index.html
 ├── .gitignore
 └── README.md
 ```
 
-## Installation & Usage
+## Cài đặt & Hướng dẫn sử dụng
 
-1. Clone the repository or download it as a ZIP archive:
-   ```bash
-   git clone https://github.com/tdtuan2007/cse122-2551271232.git
-   cd cse122-2551271232
-   ```
-2. Open `ex01/index.html` directly in any modern web browser, or open the project in VS Code and start **Live Server**.
+### 1. Tải mã nguồn về máy
 
-## Author / Contact
+Clone repository bằng Git hoặc tải về dưới dạng tệp ZIP từ GitHub:
 
-- **Name:** Trịnh Đình Tuấn
-- **Student ID (MSSV):** 2551271232
+```bash
+git clone https://github.com/tdtuan2007/cse122-2551271232.git
+cd cse122-2551271232
+```
+
+### 2. Chạy và xem từng bài tập
+
+- **Cách 1 — Mở trực tiếp bằng trình duyệt:**
+  Vào thư mục bài tập tương ứng (ví dụ `ex01/` đến `ex11/`) và nhấp đúp vào tệp `index.html` để mở bằng trình duyệt web bất kỳ (Chrome, Edge, Firefox...).
+- **Cách 2 — Mở bằng VS Code Live Server:**
+  1. Mở thư mục `cse122-2551271232` trong **Visual Studio Code**.
+  2. Cài đặt tiện ích mở rộng **Live Server** (nếu chưa có).
+  3. Mở tệp `index.html` trong thư mục bài tập muốn xem (ví dụ `ex01/index.html`) rồi nhấn **Go Live** ở thanh trạng thái hoặc chuột phải chọn **Open with Live Server**.
+
+## Tác giả & Liên hệ
+
+- **Họ và tên:** Trịnh Đình Tuấn
+- **MSSV:** `2551271232`
 - **GitHub:** [tdtuan2007](https://github.com/tdtuan2007)
