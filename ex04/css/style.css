@@ -1,3 +1,10 @@
+:root {
+    --primary-color: #1565C0;
+    --accent-color: #C62828;
+    --text-color: #222222;
+    --text-light: #FFFFFF;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -9,6 +16,14 @@ body {
     justify-content: center;
     align-items: center;
     padding: 24px 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text-color);
+}
+
+main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
 }
 
 .bai-viet {
@@ -18,7 +33,7 @@ body {
 }
 
 .bai-viet h1 {
-    color: #1565C0;
+    color: var(--primary-color);
     font-size: 26px;
     text-transform: uppercase;
     text-align: center;
@@ -33,11 +48,17 @@ body {
 
 .anh-banner {
     width: 100%;
+    height: auto;
     max-height: 280px;
     object-fit: cover;
     border-radius: 8px;
     margin: 16px 0;
     display: block;
+    transition: transform 0.3s ease;
+}
+
+.anh-banner:hover {
+    transform: scale(1.02);
 }
 
 .bai-viet p {
@@ -46,12 +67,12 @@ body {
     text-align: justify;
 }
 
-.bai-viet p:last-child {
+.bai-viet section p:last-child {
     margin-bottom: 0;
 }
 
 .bai-viet p::first-letter {
-    color: #C62828;
+    color: var(--accent-color);
     font-size: 3rem;
     font-weight: bold;
     float: left;
@@ -60,11 +81,29 @@ body {
 }
 
 .tieu-de-phu {
-    background-color: #1565C0;
-    color: #FFFFFF;
+    background-color: var(--primary-color);
+    color: var(--text-light);
     text-align: right;
     font-size: 16px;
     font-weight: normal;
     padding: 6px 12px;
     margin: 0 0 16px;
+}
+
+@media (max-width: 640px) {
+    body {
+        padding: 16px 12px;
+    }
+
+    .bai-viet h1 {
+        font-size: 22px;
+    }
+
+    .anh-banner {
+        max-height: 210px;
+    }
+
+    .bai-viet p::first-letter {
+        font-size: 2.3rem;
+    }
 }
