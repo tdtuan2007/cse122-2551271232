@@ -1,3 +1,13 @@
+:root {
+    --bg-page: #FFFFFF;
+    --bg-gradient-start: #C9A227;
+    --bg-gradient-end: #A8861B;
+    --text-color: #FFFFFF;
+    --img-border: rgba(255, 255, 255, 0.85);
+    --banner-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+    --heading-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
 * {
     box-sizing: border-box;
 }
@@ -5,34 +15,42 @@
 body {
     margin: 0;
     min-height: 100vh;
+    background-color: var(--bg-page);
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 20px;
 }
 
+main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
 .banner {
     width: 100%;
     max-width: 820px;
-    background: linear-gradient(160deg, #C9A227, #A8861B);
-    color: #FFFFFF;
+    background: linear-gradient(160deg, var(--bg-gradient-start), var(--bg-gradient-end));
+    color: var(--text-color);
     padding: 28px 36px;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+    box-shadow: var(--banner-shadow);
     display: flow-root;
 }
 
 .banner h1 {
     font-size: 26px;
     text-align: center;
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    text-shadow: var(--heading-shadow);
     margin: 0 0 20px;
 }
 
 .anh-noi {
     width: 260px;
+    height: auto;
     float: right;
     margin: 0 0 14px 18px;
-    border: 3px solid rgba(255, 255, 255, 0.85);
+    border: 3px solid var(--img-border);
     border-radius: 4px;
 }
 
