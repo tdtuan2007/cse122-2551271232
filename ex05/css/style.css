@@ -1,3 +1,10 @@
+:root {
+    --primary-color: #C2185B;
+    --accent-bg: #FFC0CB;
+    --text-color: #000000;
+    --link-color: #0000EE;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -9,6 +16,9 @@ body {
     justify-content: center;
     align-items: center;
     padding: 24px 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    color: var(--text-color);
 }
 
 .khung-trang {
@@ -17,7 +27,7 @@ body {
 }
 
 .khung-trang h1 {
-    color: #C2185B;
+    color: var(--primary-color);
     font-size: 26px;
     text-align: center;
     margin: 0 0 22px;
@@ -38,9 +48,9 @@ body {
 }
 
 .nhan-muc {
-    display: inline-block;
-    background-color: #FFC0CB;
-    color: #000000;
+    display: block;
+    background-color: var(--accent-bg);
+    color: var(--text-color);
     font-weight: bold;
     padding: 4px 10px;
     font-size: 16px;
@@ -63,10 +73,14 @@ body {
 }
 
 .ban-quyen {
-    color: #0000EE;
+    color: var(--link-color);
     text-decoration: underline;
     text-align: center;
     margin: 10px 0 0;
+}
+
+.ban-quyen p {
+    margin: 0;
 }
 
 @media (max-width: 600px) {
