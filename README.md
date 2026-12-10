@@ -21,7 +21,8 @@ cse122-2551271232/
 ├── ex07/   # Bài 07: Trang chương trình khuyến mãi dầu gội Double Rich
 ├── ex08/   # Bài 08: Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?"
 ├── ex09/   # Bài 09: Trang Hồ sơ cá nhân trực tuyến (CV Online)
-└── ex10/   # Bài 10: Trang Biểu mẫu liên hệ khách hàng (HTML5 Form)
+├── ex10/   # Bài 10: Trang Biểu mẫu liên hệ khách hàng (HTML5 Form)
+└── ex11/   # Bài 11: Thư viện ảnh danh thắng Việt Nam (figure / figcaption)
 ```
 
 ## Danh sách bài tập
@@ -38,6 +39,7 @@ cse122-2551271232/
 | 08 | `ex08/` | Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?" | [ex08/README.md](ex08/README.md) |
 | 09 | `ex09/` | Trang Hồ sơ cá nhân trực tuyến (CV Online) | [ex09/README.md](ex09/README.md) |
 | 10 | `ex10/` | Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) | [ex10/README.md](ex10/README.md) |
+| 11 | `ex11/` | Thư viện ảnh danh thắng Việt Nam (`figure` / `figcaption`) | [ex11/README.md](ex11/README.md) |
 
 ## Công nghệ sử dụng
 
