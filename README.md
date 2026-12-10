@@ -1,92 +1,62 @@
-# CSE122 - Bài Tập Thực Hành Phát Triển Ứng Dụng Web Cơ Bản
+# CSE122 — Phát triển ứng dụng Web cơ bản
 
-## Mô tả
+Kho lưu trữ bài tập thực hành môn **CSE122 — Phát triển ứng dụng Web cơ bản** (HTML5, CSS3, JavaScript) tại Trường Đại học Thủy lợi (TLU).
 
-Kho lưu trữ này tổng hợp các bài tập thực hành của học phần **Phát triển ứng dụng Web cơ bản (CSE122)**, gồm 11 bài từ `ex01` đến `ex11` được xây dựng bằng HTML và CSS.
-Mỗi thư mục bài tập được tổ chức độc lập với tệp giao diện `index.html`, tệp định kiểu `css/style.css` và thư mục hình ảnh `images/` (đối với các bài có sử dụng tài nguyên ảnh).
+## Giới thiệu
+
+Repository này tổng hợp các bài tập thực hành thiết kế và xây dựng giao diện web tĩnh chuẩn HTML5 ngữ nghĩa, CSS3 (Flexbox, CSS Grid, CSS Variables, Responsive Design) và JavaScript cơ bản. Mỗi bài tập được tổ chức trong một thư mục riêng (`ex01/` đến `ex10/`) kèm tài liệu `README.md` chi tiết cho từng bài.
 
 ## Cấu trúc thư mục
 
 ```text
 cse122-2551271232/
-├── ex01/
-│   ├── css/
-│   │   └── style.css
-│   └── index.html
-├── ex02/
-│   ├── css/
-│   │   └── style.css
-│   ├── images/
-│   └── index.html
-├── ex03/
-│   ├── css/
-│   │   └── style.css
-│   ├── images/
-│   └── index.html
-├── ex04/
-│   ├── css/
-│   │   └── style.css
-│   ├── images/
-│   └── index.html
-├── ex05/
-│   ├── css/
-│   │   └── style.css
-│   ├── images/
-│   └── index.html
-├── ex06/
-│   ├── css/
-│   │   └── style.css
-│   ├── images/
-│   └── index.html
-├── ex07/
-│   ├── css/
-│   │   └── style.css
-│   ├── images/
-│   └── index.html
-├── ex08/
-│   ├── css/
-│   │   └── style.css
-│   ├── images/
-│   └── index.html
-├── ex09/
-│   ├── css/
-│   │   └── style.css
-│   └── index.html
-├── ex10/
-│   ├── css/
-│   │   └── style.css
-│   └── index.html
-├── ex11/
-│   ├── css/
-│   │   └── style.css
-│   ├── images/
-│   └── index.html
 ├── .gitignore
-└── README.md
+├── README.md
+├── ex01/   # Bài 01: Trang thơ "Bốn mùa"
+├── ex02/   # Bài 02: Quảng cáo tour du lịch "Hành trình Trung Hoa"
+├── ex03/   # Bài 03: Trang giới thiệu Di sản Vịnh Hạ Long
+├── ex04/   # Bài 04: Trang giới thiệu thành phố Đà Nẵng
+├── ex05/   # Bài 05: Trang giới thiệu Công ty Hoa tươi Nhân Ái
+├── ex06/   # Bài 06: Bảng danh sách "Các món ngon Hà Nội"
+├── ex07/   # Bài 07: Trang chương trình khuyến mãi dầu gội Double Rich
+├── ex08/   # Bài 08: Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?"
+├── ex09/   # Bài 09: Trang Hồ sơ cá nhân trực tuyến (CV Online)
+└── ex10/   # Bài 10: Trang Biểu mẫu liên hệ khách hàng (HTML5 Form)
 ```
 
-## Cài đặt & Hướng dẫn sử dụng
+## Danh sách bài tập
 
-### 1. Tải mã nguồn về máy
+| STT | Thư mục | Tên bài tập | Tài liệu |
+| --- | --- | --- | --- |
+| 01 | `ex01/` | Trang thơ "Bốn mùa" | [ex01/README.md](ex01/README.md) |
+| 02 | `ex02/` | Quảng cáo tour du lịch "Hành trình Trung Hoa" | [ex02/README.md](ex02/README.md) |
+| 03 | `ex03/` | Trang giới thiệu Di sản Vịnh Hạ Long | [ex03/README.md](ex03/README.md) |
+| 04 | `ex04/` | Trang giới thiệu thành phố Đà Nẵng | [ex04/README.md](ex04/README.md) |
+| 05 | `ex05/` | Trang giới thiệu Công ty Hoa tươi Nhân Ái | [ex05/README.md](ex05/README.md) |
+| 06 | `ex06/` | Bảng danh sách "Các món ngon Hà Nội" | [ex06/README.md](ex06/README.md) |
+| 07 | `ex07/` | Trang chương trình khuyến mãi dầu gội Double Rich | [ex07/README.md](ex07/README.md) |
+| 08 | `ex08/` | Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?" | [ex08/README.md](ex08/README.md) |
+| 09 | `ex09/` | Trang Hồ sơ cá nhân trực tuyến (CV Online) | [ex09/README.md](ex09/README.md) |
+| 10 | `ex10/` | Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) | [ex10/README.md](ex10/README.md) |
 
-Clone repository bằng Git hoặc tải về dưới dạng tệp ZIP từ GitHub:
+## Công nghệ sử dụng
 
-```bash
-git clone https://github.com/tdtuan2007/cse122-2551271232.git
-cd cse122-2551271232
-```
+- **HTML5**: Thẻ ngữ nghĩa (`main`, `header`, `nav`, `section`, `article`, `aside`, `footer`), biểu mẫu chuẩn HTML5 và thuộc tính ARIA hỗ trợ truy cập.
+- **CSS3**: Biến CSS (`:root`), Flexbox, CSS Grid và Responsive `@media` queries.
+- **JavaScript (ES6+)**: Kiểm tra hợp lệ dữ liệu biểu mẫu phía trình khách (Bài 10).
 
-### 2. Chạy và xem từng bài tập
+## Hướng dẫn chạy
 
-- **Cách 1 — Mở trực tiếp bằng trình duyệt:**
-  Vào thư mục bài tập tương ứng (ví dụ `ex01/` đến `ex11/`) và nhấp đúp vào tệp `index.html` để mở bằng trình duyệt web bất kỳ (Chrome, Edge, Firefox...).
-- **Cách 2 — Mở bằng VS Code Live Server:**
-  2.1. Mở thư mục `cse122-2551271232` trong **Visual Studio Code**.
-  2.2. Cài đặt tiện ích mở rộng **Live Server** (nếu chưa có).
-  2.3. Mở tệp `index.html` trong thư mục bài tập muốn xem (ví dụ `ex01/index.html`) rồi nhấn **Go Live** ở thanh trạng thái hoặc chuột phải chọn **Open with Live Server**.
+1. Clone repository về máy:
+   ```bash
+   git clone https://github.com/tdtuan2007/cse122-2551271232.git
+   cd cse122-2551271232
+   ```
+2. Mở trực tiếp tệp `index.html` trong thư mục bài tập tương ứng (ví dụ `ex01/index.html`) bằng trình duyệt web bất kỳ, hoặc dùng tiện ích **Live Server** trên VS Code.
 
 ## Tác giả
 
-- **Họ và tên:** Trịnh Đình Tuấn
-- **MSSV:** `2551271232`
-- **GitHub:** [tdtuan2007](https://github.com/tdtuan2007)
+- **Họ và tên**: Trịnh Đình Tuấn
+- **Mã sinh viên**: 2551271232
+- **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
+- **GitHub**: [tdtuan2007/cse122-2551271232](https://github.com/tdtuan2007/cse122-2551271232)
