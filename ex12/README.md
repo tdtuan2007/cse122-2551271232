@@ -30,6 +30,12 @@ ex12/
 1. Mở trực tiếp tệp `ex12/index.html` trên trình duyệt web (hoặc chạy bằng **Live Server**).
 2. Nhập Ngày, Tháng, Năm bất kỳ rồi nhấn **In lịch** để xem kết quả cập nhật ngay lập tức.
 
+## Kiểm thử (Test Cases)
+
+- Nhập `24/12/2026` → hiển thị **Thứ Năm**, không tải lại trang.
+- Nhập ngày năm nhuận `29/02/2024` → hiển thị hợp lệ (**Thứ Năm**).
+- Nhập ngày không tồn tại `30/02/2026` → hiển thị thông báo lỗi rõ ràng.
+
 ## Công nghệ sử dụng
 
 - HTML5
