@@ -66,9 +66,7 @@ function renderWonders() {
         img.alt = item.name;
         img.width = item.width;
         img.height = item.height;
-        if (item.id > 3) {
-            img.loading = 'lazy';
-        }
+        img.decoding = 'async';
 
         const body = document.createElement('div');
         body.className = 'wonder-body';
