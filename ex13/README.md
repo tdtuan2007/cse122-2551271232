@@ -31,6 +31,11 @@ ex13/
 1. Mở trực tiếp tệp `ex13/index.html` trên trình duyệt web (hoặc chạy bằng **Live Server**).
 2. Đồng hồ và lời chào sẽ tự động chạy theo giờ hệ thống.
 
+## Kiểm thử (Test Cases)
+
+- Vừa mở trang hiển thị đúng giờ/phút/giây ngay lập tức, không bị trễ 1 giây.
+- Chữ số tự cập nhật liên tục mỗi 1000ms và lời chào khớp khung giờ sáng (`< 12h`), chiều (`12h–17h`), tối (`>= 18h`).
+
 ## Công nghệ sử dụng
 
 - HTML5
