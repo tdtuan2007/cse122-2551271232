@@ -1,0 +1,11 @@
+{
+  "name": "cse122-2551271232",
+  "version": "1.0.0",
+  "description": "Bài tập thực hành môn CSE122 - Phát triển ứng dụng Web cơ bản (HTML5, CSS3, JavaScript)",
+  "private": true,
+  "scripts": {
+    "start": "npx live-server ."
+  },
+  "author": "Trịnh Đình Tuấn (2551271232)",
+  "license": "MIT"
+}
