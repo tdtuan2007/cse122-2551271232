@@ -27,6 +27,12 @@ ex15/
 1. Mở trực tiếp tệp `ex15/index.html` trên trình duyệt web (hoặc chạy bằng **Live Server**).
 2. Nhấn các phím trên giao diện hoặc gõ trực tiếp từ bàn phím để tính toán.
 
+## Kiểm thử (Test Cases)
+
+- Phép tính ưu tiên nhân chia: `12 + 8 × 3` → `36`.
+- Phép tính có ngoặc và phần trăm: `(10 + 5) ÷ 3` → `5`, `50% × 200` → `100`.
+- Chia cho 0 (`10 ÷ 0`) → hiển thị `Lỗi` an toàn, không crash.
+
 ## Công nghệ sử dụng
 
 - HTML5
