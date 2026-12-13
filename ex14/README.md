@@ -33,6 +33,11 @@ ex14/
 
 1. Mở trực tiếp tệp `ex14/index.html` trên trình duyệt web (hoặc chạy bằng **Live Server**).
 
+## Kiểm thử (Test Cases)
+
+- Hiển thị đủ 6 thẻ kỳ quan đánh số `1.` đến `6.` trên lưới 3 cột × 2 hàng ở màn hình máy tính.
+- Thu nhỏ trình duyệt xuống `<= 820px` (2 cột) và `<= 540px` (1 cột) không vỡ bố cục hay méo ảnh.
+
 ## Công nghệ sử dụng
 
 - HTML5
