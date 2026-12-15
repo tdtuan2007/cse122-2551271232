@@ -3,14 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bảng giá khoá học</title>
+    <meta name="description" content="Báº£ng giĂ¡ khoĂ¡ há»c 3 gĂ³i chuyĂªn nghiá»‡p (Starter, Pro phá»• biáº¿n nháº¥t vá»›i Bootstrap 6, Team) thiáº¿t káº¿ báº±ng CSS3 thuáº§n.">
+    <title>Báº£ng giĂ¡ khoĂ¡ há»c</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main>
-        <header>
-            <h1>Bảng giá khoá học</h1>
+    <main class="pricing-wrapper">
+        <header class="pricing-header">
+            <h1>Báº£ng giĂ¡ khoĂ¡ há»c</h1>
+            <p>Chá»n gĂ³i phĂ¹ há»£p &mdash; hiá»‡u á»©ng chuyá»ƒn Ä‘á»™ng vĂ  lĂ m ná»•i báº­t gĂ³i phá»• biáº¿n.</p>
         </header>
+
+        <section class="pricing-grid" aria-label="3 gĂ³i khoĂ¡ há»c">
+            <article class="plan">
+                <p class="plan-badge">CÆ  Báº¢N</p>
+                <h2>Starter</h2>
+                <p class="plan-price">0 Ä‘</p>
+                <ul class="plan-features">
+                    <li>12 bĂ i HTML/CSS</li>
+                    <li>Video hÆ°á»›ng dáº«n</li>
+                    <li>Há»— trá»£ qua email</li>
+                </ul>
+                <a href="#starter" class="plan-btn">Báº¯t Ä‘áº§u</a>
+            </article>
+
+            <article class="plan hot">
+                <p class="plan-badge">PHá»” BIáº¾N NHáº¤T</p>
+                <h2>Pro</h2>
+                <p class="plan-price">499 k<span>/thĂ¡ng</span></p>
+                <ul class="plan-features">
+                    <li>30 bĂ i HTML/CSS/JS</li>
+                    <li>Bootstrap 6</li>
+                    <li>Cháº¥m bĂ i + pháº£n há»“i</li>
+                    <li>Há»— trá»£ 1-1</li>
+                </ul>
+                <a href="#pro" class="plan-btn">ÄÄƒng kĂ½ ngay</a>
+            </article>
+
+            <article class="plan">
+                <p class="plan-badge">NĂ‚NG CAO</p>
+                <h2>Team</h2>
+                <p class="plan-price">1.2 tr<span>/thĂ¡ng</span></p>
+                <ul class="plan-features">
+                    <li>Má»i quyá»n lá»£i gĂ³i Pro</li>
+                    <li>Dá»± Ă¡n nhĂ³m</li>
+                    <li>Mentor riĂªng</li>
+                </ul>
+                <a href="#team" class="plan-btn">LiĂªn há»‡</a>
+            </article>
+        </section>
     </main>
 </body>
 </html>
