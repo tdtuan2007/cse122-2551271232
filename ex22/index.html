@@ -3,14 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chế độ Tối / Sáng</title>
+    <meta name="description" content="Trang minh há»a ká»¹ thuáº­t chuyá»ƒn Ä‘á»•i giao diá»‡n SĂ¡ng / Tá»‘i sá»­ dá»¥ng CSS Variables (:root, .toi), nĂºt gáº¡t JavaScript vĂ  hiá»‡u á»©ng transition mÆ°á»£t.">
+    <title>Cháº¿ Ä‘á»™ Tá»‘i / SĂ¡ng</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <main>
-        <header>
-            <h1>Chế độ Tối / Sáng</h1>
+<body class="toi">
+    <main class="theme-wrapper">
+        <header class="thanh-dau">
+            <h1>Cháº¿ Ä‘á»™ Tá»‘i / SĂ¡ng</h1>
+            <button
+                type="button"
+                class="cong-gat"
+                id="theme-toggle"
+                role="switch"
+                aria-checked="true"
+                aria-label="Báº­t hoáº·c táº¯t cháº¿ Ä‘á»™ Tá»‘i"
+            >
+                <span class="knob" aria-hidden="true"></span>
+            </button>
         </header>
+
+        <section class="cards-grid" aria-label="CĂ¡c ká»¹ thuáº­t sá»­ dá»¥ng">
+            <article class="info-card">
+                <h2>Biáº¿n CSS (CSS Variables)</h2>
+                <p>ToĂ n bá»™ mĂ u sáº¯c Ä‘Æ°á»£c khai bĂ¡o trong <code>:root</code> vĂ  ghi Ä‘Ă¨ báº±ng class <code>.toi</code>.</p>
+            </article>
+
+            <article class="info-card">
+                <h2>Chuyá»ƒn Ä‘á»•i báº±ng JavaScript</h2>
+                <p>NĂºt gáº¡t thĂªm/bá» class <code>.toi</code> trĂªn <code>&lt;body&gt;</code> &mdash; má»i thĂ nh pháº§n tá»± Ä‘á»•i mĂ u.</p>
+            </article>
+
+            <article class="info-card">
+                <h2>Chuyá»ƒn mĂ u mÆ°á»£t</h2>
+                <p>DĂ¹ng <code>transition</code> Ä‘á»ƒ mĂ u ná»n vĂ  chá»¯ chuyá»ƒn dáº§n, khĂ´ng bá»‹ giáº­t.</p>
+            </article>
+        </section>
+
+        <p class="status-note" id="theme-status" role="status" aria-live="polite">
+            ÄĂ¢y lĂ  giao diá»‡n á»Ÿ cháº¿ Ä‘á»™ Tá»I (Ä‘ang báº­t).
+        </p>
     </main>
+
+    <script src="js/script.js" defer></script>
 </body>
 </html>
