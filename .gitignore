@@ -21,3 +21,6 @@ build/
 # Logs
 *.log
 npm-debug.log*
+
+# Local agent rules
+AGENTS.md
