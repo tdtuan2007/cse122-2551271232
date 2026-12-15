@@ -3,14 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hệ thống bài tập Lập trình Web</title>
+    <meta name="description" content="Cá»•ng thĂ´ng tin 4 vĂ¹ng Banner, Menu, Ná»™i dung chĂ­nh vĂ  Quáº£ng cĂ¡o xĂ¢y dá»±ng báº±ng CSS Grid Areas thay tháº¿ frameset.">
+    <title>Há»‡ thá»‘ng bĂ i táº­p Láº­p trĂ¬nh Web</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main>
-        <header>
-            <h1>Hệ thống bài tập Lập trình Web</h1>
+    <div class="portal-layout">
+        <header class="portal-banner">
+            <img src="images/LogoTT.gif" alt="Logo" width="96" height="96">
+            <h1>Há»‡ thá»‘ng bĂ i táº­p Láº­p trĂ¬nh Web</h1>
         </header>
-    </main>
+
+        <nav class="portal-menu" aria-label="Danh má»¥c há»c pháº§n">
+            <ul>
+                <li><a href="#html">NgĂ´n ngá»¯ HTML</a></li>
+                <li><a href="#javascript">NgĂ´n ngá»¯ JavaScript</a></li>
+                <li><a href="#js-objects">CĂ¡c Ä‘á»‘i tÆ°á»£ng trong JavaScript</a></li>
+                <li><a href="#css-layout">CSS vĂ  bá»‘ cá»¥c hiá»‡n Ä‘áº¡i</a></li>
+            </ul>
+        </nav>
+
+        <main class="portal-main" id="html">
+            <h2>BĂ i táº­p HTML cÆ¡ báº£n</h2>
+
+            <p class="topic-bar">
+                &bull; Äáº£o chuá»—i &nbsp;&nbsp;&bull; PhĂ¢n tĂ­ch chuá»—i &nbsp;&nbsp;&bull; TĂ¬m vĂ  thay tháº¿
+            </p>
+
+            <p class="prompt-label">Thiáº¿t káº¿ trang web cĂ³ ná»™i dung nhÆ° sau:</p>
+
+            <section class="sample-frame" aria-label="Ná»™i dung máº«u">
+                <p class="sample-title">Trung TĂ¢m Tin há»c &ndash; ÄH KHTN</p>
+                <p class="sample-subtitle">ChĂ o má»«ng cĂ¡c báº¡n Ä‘áº¿n vá»›i ngĂ´n ngá»¯ HTML</p>
+            </section>
+        </main>
+
+        <aside class="portal-ads" aria-label="Quáº£ng cĂ¡o">
+            <img src="images/Qcao01.gif" alt="Quáº£ng cĂ¡o 1" width="130" height="180">
+            <img src="images/Qcao02.gif" alt="Quáº£ng cĂ¡o 2" width="136" height="210">
+        </aside>
+    </div>
 </body>
 </html>
