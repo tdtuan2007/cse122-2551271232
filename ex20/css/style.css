@@ -32,3 +32,97 @@ body {
     height: 0;
     overflow: hidden;
 }
+
+.lab-wrapper {
+    width: 100%;
+    max-width: 760px;
+}
+
+.lab-header {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.lab-header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: var(--text-dark);
+}
+
+.khung-anh {
+    background-color: var(--stage-bg);
+    border-radius: 12px;
+    padding: 32px 24px 26px;
+    text-align: center;
+    box-shadow: var(--stage-shadow);
+    margin-bottom: 20px;
+}
+
+.khung-anh img {
+    width: 240px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 18px;
+    border-radius: 8px;
+    transition: filter 0.35s ease, transform 0.35s ease;
+}
+
+.metallic-caption {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 32px;
+    font-style: italic;
+    font-weight: 700;
+    background: linear-gradient(180deg, #fff6b7 0%, #f5c542 45%, #b8860b 75%, #ffe680 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    letter-spacing: 0.5px;
+}
+
+.thanh-nut {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.effect-btn {
+    padding: 9px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--btn-bg);
+    color: var(--btn-text);
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.1s ease;
+}
+
+.effect-btn:hover {
+    background-color: var(--btn-hover);
+}
+
+.effect-btn:active {
+    transform: scale(0.97);
+}
+
+.effect-btn:focus-visible {
+    outline: 2px solid var(--btn-active-bg);
+    outline-offset: 2px;
+}
+
+.effect-btn.active {
+    background-color: var(--btn-active-bg);
+    color: var(--btn-active-text);
+}
+
+/* 13 CSS3 & SVG Filter Effects */
+.fx-gray {
+    filter: grayscale(1);
+}
+
+.fx-xray {
+    filter: grayscale(1) invert(1) contrast(1.4);
+}
