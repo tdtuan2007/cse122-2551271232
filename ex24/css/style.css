@@ -1,0 +1,34 @@
+﻿:root {
+    --bg-page: #f8fafc;
+    --card-bg: #FFFFFF;
+    --border-color: #e2e8f0;
+    --primary-indigo: #4f46e5;
+    --primary-hover: #4338ca;
+    --badge-bg: #eef2ff;
+    --text-primary: #0f172a;
+    --text-muted: #64748b;
+    --text-light: #FFFFFF;
+    --card-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    --hot-shadow: 0 18px 36px rgba(79, 70, 229, 0.22);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-page);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 36px 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text-primary);
+}
+
+.pricing-wrapper {
+    width: 100%;
+    max-width: 960px;
+}
