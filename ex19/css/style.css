@@ -24,3 +24,36 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     color: var(--text-color);
 }
+
+.page-wrapper {
+    width: 100%;
+    max-width: 900px;
+}
+
+.destination-card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: var(--card-shadow);
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 28px;
+    align-items: start;
+}
+
+.media-col img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    box-shadow: var(--img-shadow);
+    object-fit: cover;
+}
+
+.content-col h1 {
+    margin: 0 0 16px;
+    color: var(--title-gold);
+    font-size: 28px;
+    font-weight: 700;
+    text-shadow: 1px 1px 0 rgba(120, 80, 0, 0.55), 2px 3px 6px rgba(0, 0, 0, 0.18);
+}
