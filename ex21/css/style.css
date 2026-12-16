@@ -38,3 +38,73 @@ body {
         "banner banner banner"
         "menu main qc";
 }
+
+.portal-banner {
+    grid-area: banner;
+    background-color: var(--primary-red);
+    background-image: linear-gradient(90deg, rgba(198, 40, 40, 0.88), rgba(142, 0, 0, 0.72)), url("../images/Nen_banner.jpg");
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.portal-banner img {
+    width: 68px;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+}
+
+.portal-banner h1 {
+    margin: 0;
+    font-size: 26px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.portal-menu {
+    grid-area: menu;
+    background: linear-gradient(180deg, var(--primary-red), var(--dark-red));
+    padding: 18px 14px;
+}
+
+.portal-menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.portal-menu a {
+    display: block;
+    padding: 10px 12px;
+    color: var(--text-light);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: background-color 0.2s ease;
+}
+
+.portal-menu a:hover,
+.portal-menu a:focus-visible {
+    background-color: rgba(255, 255, 255, 0.24);
+    outline: none;
+}
+
+.portal-main {
+    grid-area: main;
+    padding: 24px 28px;
+}
+
+.portal-main h2 {
+    margin: 0 0 14px;
+    color: var(--primary-red);
+    font-size: 22px;
+}
