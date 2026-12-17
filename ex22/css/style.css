@@ -126,3 +126,13 @@ body.toi .cong-gat .knob {
     color: var(--nhan);
     transition: color 0.35s ease;
 }
+
+@media (max-width: 720px) {
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .thanh-dau h1 {
+        font-size: 22px;
+    }
+}
