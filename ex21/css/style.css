@@ -108,3 +108,60 @@ body {
     color: var(--primary-red);
     font-size: 22px;
 }
+
+.topic-bar {
+    margin: 0 0 18px;
+    padding: 10px 14px;
+    background-color: var(--highlight-bg);
+    border: 1px solid var(--highlight-border);
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #7c4a03;
+}
+
+.prompt-label {
+    margin: 0 0 14px;
+    font-size: 15px;
+}
+
+.sample-frame {
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    padding: 26px 20px;
+    text-align: center;
+    background-color: #fafafa;
+}
+
+.sample-title {
+    margin: 0 0 10px;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--primary-red);
+}
+
+.sample-subtitle {
+    margin: 0;
+    font-size: 16px;
+    color: #1565C0;
+}
+
+.portal-ads {
+    grid-area: qc;
+    background-color: #f8fafc;
+    border-left: 1px solid var(--border-light);
+    padding: 18px 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.portal-ads img {
+    width: 136px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+    border: 1px solid var(--border-light);
+}
