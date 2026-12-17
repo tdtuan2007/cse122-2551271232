@@ -114,3 +114,25 @@ body {
 .south-flavors li {
     break-inside: avoid;
 }
+
+@media (max-width: 680px) {
+    .article-card {
+        padding: 20px 18px;
+    }
+
+    .article-card h1 {
+        font-size: 25px;
+    }
+
+    .cot-bai {
+        grid-template-columns: 1fr;
+    }
+
+    .cot-bai p:first-of-type::first-letter {
+        font-size: 2.3rem;
+    }
+
+    .south-flavors ul {
+        columns: 1;
+    }
+}
