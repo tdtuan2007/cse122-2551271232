@@ -1,47 +1,47 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Trang minh há»a ká»¹ thuáº­t chuyá»ƒn Ä‘á»•i giao diá»‡n SĂ¡ng / Tá»‘i sá»­ dá»¥ng CSS Variables (:root, .toi), nĂºt gáº¡t JavaScript vĂ  hiá»‡u á»©ng transition mÆ°á»£t.">
-    <title>Cháº¿ Ä‘á»™ Tá»‘i / SĂ¡ng</title>
+    <meta name="description" content="Trang minh họa kỹ thuật chuyển đổi giao diện Sáng / Tối sử dụng CSS Variables (:root, .toi), nút gạt JavaScript và hiệu ứng transition mượt.">
+    <title>Chế độ Tối / Sáng</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="toi">
     <main class="theme-wrapper">
         <header class="thanh-dau">
-            <h1>Cháº¿ Ä‘á»™ Tá»‘i / SĂ¡ng</h1>
+            <h1>Chế độ Tối / Sáng</h1>
             <button
                 type="button"
                 class="cong-gat"
                 id="theme-toggle"
                 role="switch"
                 aria-checked="true"
-                aria-label="Báº­t hoáº·c táº¯t cháº¿ Ä‘á»™ Tá»‘i"
+                aria-label="Bật hoặc tắt chế độ Tối"
             >
                 <span class="knob" aria-hidden="true"></span>
             </button>
         </header>
 
-        <section class="cards-grid" aria-label="CĂ¡c ká»¹ thuáº­t sá»­ dá»¥ng">
+        <section class="cards-grid" aria-label="Các kỹ thuật sử dụng">
             <article class="info-card">
-                <h2>Biáº¿n CSS (CSS Variables)</h2>
-                <p>ToĂ n bá»™ mĂ u sáº¯c Ä‘Æ°á»£c khai bĂ¡o trong <code>:root</code> vĂ  ghi Ä‘Ă¨ báº±ng class <code>.toi</code>.</p>
+                <h2>Biến CSS (CSS Variables)</h2>
+                <p>Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.toi</code>.</p>
             </article>
 
             <article class="info-card">
-                <h2>Chuyá»ƒn Ä‘á»•i báº±ng JavaScript</h2>
-                <p>NĂºt gáº¡t thĂªm/bá» class <code>.toi</code> trĂªn <code>&lt;body&gt;</code> &mdash; má»i thĂ nh pháº§n tá»± Ä‘á»•i mĂ u.</p>
+                <h2>Chuyển đổi bằng JavaScript</h2>
+                <p>Nút gạt thêm/bỏ class <code>.toi</code> trên <code>&lt;body&gt;</code> &mdash; mọi thành phần tự đổi màu.</p>
             </article>
 
             <article class="info-card">
-                <h2>Chuyá»ƒn mĂ u mÆ°á»£t</h2>
-                <p>DĂ¹ng <code>transition</code> Ä‘á»ƒ mĂ u ná»n vĂ  chá»¯ chuyá»ƒn dáº§n, khĂ´ng bá»‹ giáº­t.</p>
+                <h2>Chuyển màu mượt</h2>
+                <p>Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.</p>
             </article>
         </section>
 
         <p class="status-note" id="theme-status" role="status" aria-live="polite">
-            ÄĂ¢y lĂ  giao diá»‡n á»Ÿ cháº¿ Ä‘á»™ Tá»I (Ä‘ang báº­t).
+            Đây là giao diện ở chế độ TỐI (đang bật).
         </p>
     </main>
 
