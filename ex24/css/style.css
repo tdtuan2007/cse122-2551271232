@@ -1,4 +1,4 @@
-﻿:root {
+:root {
     --bg-page: #f8fafc;
     --card-bg: #FFFFFF;
     --border-color: #e2e8f0;
@@ -138,7 +138,7 @@ body {
 }
 
 .plan-features li::before {
-    content: "âœ“";
+    content: "✓";
     position: absolute;
     left: 0;
     color: var(--primary-indigo);
