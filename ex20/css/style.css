@@ -126,3 +126,47 @@ body {
 .fx-xray {
     filter: grayscale(1) invert(1) contrast(1.4);
 }
+
+.fx-invert {
+    filter: invert(1);
+}
+
+.fx-fliph {
+    transform: scaleX(-1);
+}
+
+.fx-flipv {
+    transform: scaleY(-1);
+}
+
+.fx-glow {
+    filter: drop-shadow(0 0 14px #facc15) brightness(1.1);
+}
+
+.fx-shadow {
+    filter: drop-shadow(8px 8px 6px rgba(0, 0, 0, 0.85));
+}
+
+.fx-bold-shadow {
+    filter: drop-shadow(12px 12px 2px rgba(255, 255, 255, 0.45)) drop-shadow(-4px -4px 4px rgba(0, 0, 0, 0.9));
+}
+
+.fx-dropshadow {
+    filter: drop-shadow(10px 10px 10px rgba(13, 110, 253, 0.75));
+}
+
+.fx-blur {
+    filter: blur(4px);
+}
+
+.fx-wave {
+    filter: url(#song);
+}
+
+.fx-mask {
+    filter: sepia(1) hue-rotate(190deg) saturate(3) contrast(1.2);
+}
+
+.fx-alpha {
+    filter: opacity(0.45);
+}
