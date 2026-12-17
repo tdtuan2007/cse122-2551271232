@@ -69,3 +69,48 @@ body {
 .cot-bai p:last-child {
     margin-bottom: 0;
 }
+
+.cot-bai p:first-of-type::first-letter {
+    color: var(--accent-orange);
+    font-size: 3rem;
+    font-weight: 700;
+    float: left;
+    line-height: 0.85;
+    padding: 0.1rem 0.4rem 0 0;
+}
+
+.article-media img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.south-flavors {
+    border: 2px solid var(--accent-green);
+    background-color: var(--aside-bg);
+    border-radius: 8px;
+    padding: 16px 22px;
+}
+
+.south-flavors h2 {
+    margin: 0 0 12px;
+    color: var(--accent-green);
+    font-style: italic;
+    font-size: 19px;
+}
+
+.south-flavors ul {
+    margin: 0;
+    padding-left: 22px;
+    columns: 2;
+    column-gap: 28px;
+    list-style-image: url("../images/icon_list_c.gif");
+    line-height: 1.85;
+    font-size: 14.5px;
+}
+
+.south-flavors li {
+    break-inside: avoid;
+}
