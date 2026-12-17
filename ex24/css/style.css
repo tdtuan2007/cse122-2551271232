@@ -181,3 +181,18 @@ body {
     background-color: var(--primary-hover);
     color: var(--text-light);
 }
+
+@media (max-width: 768px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .plan.hot,
+    .plan.hot:hover {
+        transform: none;
+    }
+
+    .pricing-header h1 {
+        font-size: 24px;
+    }
+}
