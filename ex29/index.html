@@ -9,9 +9,30 @@
 </head>
 <body class="bg-1 py-7">
     <main class="container">
-        <header class="mb-7">
-            <h1 class="h4 fw-bold mb-0">Bảng kết quả học tập</h1>
-        </header>
+        <article class="card shadow-sm">
+            <div class="card-body p-7">
+                <header class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-5">
+                    <h1 class="h4 fw-bold mb-0" id="grade-table-title">Bảng kết quả học tập</h1>
+                    <span class="badge badge-lg theme-primary">Học kỳ 2 - 2026</span>
+                </header>
+
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover align-middle mb-5">
+                        <thead data-bs-theme="dark">
+                            <tr>
+                                <th>#</th>
+                                <th>Mã SV</th>
+                                <th>Họ và tên</th>
+                                <th>Lớp</th>
+                                <th>Điểm TB</th>
+                                <th>Trạng thái</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+        </article>
     </main>
 
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
