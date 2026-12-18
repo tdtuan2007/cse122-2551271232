@@ -17,8 +17,13 @@ ex21/
     ├── Nen6.GIF
     ├── Nen_banner.jpg
     ├── Qcao01.gif
-    └── Qcao02.gif
+    ├── Qcao02.gif
+    └── screenshot.png
 ```
+
+## Ảnh minh họa (Demo)
+
+![Demo Bài 21 - Cổng thông tin 4 vùng với CSS Grid Areas](images/screenshot.png)
 
 ## Tính năng & đặc tả giao diện
 
