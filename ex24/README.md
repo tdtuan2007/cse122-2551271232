@@ -24,7 +24,7 @@ ex24/
 
 - Lưới 3 cột `grid-template-columns: repeat(3, 1fr)`, cả 3 thẻ cao bằng nhau và 3 nút hành động nằm thẳng hàng ở đáy nhờ Flexbox dọc (`flex: 1` cho danh sách quyền lợi).
 - Gói nổi bật `.plan.hot` (Pro): viền `2px solid #4f46e5`, `transform: translateY(-10px)`, bóng đổ `rgba(79, 70, 229, 0.22)`, nội dung cập nhật đúng đề mới gồm `Bootstrap 6` và nút *"Đăng ký ngay"* nền `#4f46e5` chữ trắng.
-- Responsive (`<= 768px`): lưới chuyển thành 1 cột và bỏ `translateY` của gói Pro.
+- Responsive (`<= 768px`): lưới chuyển thành 1 cột và bỏ `translateY` của gói Pro; hỗ trợ chế độ tối (`prefers-color-scheme: dark`) và `prefers-reduced-motion`.
 
 ## Minh họa CSS nổi bật
 
