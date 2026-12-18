@@ -22,3 +22,39 @@ ex19/
 - Tiêu đề `28px` màu `#C9A227` có hiệu ứng bóng đổ nổi khối (`text-shadow`).
 - Khung nội dung viền nét đứt `2px dashed #E07B00` bo góc `8px`, nhấn mạnh địa danh bằng màu đỏ đậm.
 - Responsive chuyển về 1 cột trên màn hình nhỏ (`<= 740px`).
+
+## Minh họa CSS nổi bật
+
+```css
+.destination-card {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 28px;
+}
+
+.content-box {
+    border: 2px dashed var(--border-dashed);
+    border-radius: 8px;
+}
+```
+
+## Hướng dẫn chạy (Usage)
+
+1. Mở trực tiếp tệp `ex19/index.html` trên trình duyệt web (hoặc chạy bằng **Live Server**).
+
+## Kiểm thử (Test Cases)
+
+- Trên desktop: hiển thị ảnh bên trái (`300px`) và tiêu đề + khung viền nét đứt bên phải.
+- Trên mobile (`<= 740px`): ảnh chuyển lên trên, khung nội dung xuống dưới, không tràn ngang.
+
+## Công nghệ sử dụng
+
+- HTML5 (Semantic Tags)
+- CSS3 (CSS Variables, CSS Grid, `text-shadow`, Dashed Border, Responsive)
+
+## Tác giả (Author)
+
+- **Sinh viên**: Trịnh Đình Tuấn
+- **Mã sinh viên**: 2551271232
+- **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
+- **Repository**: https://github.com/tdtuan2007/cse122-2551271232
