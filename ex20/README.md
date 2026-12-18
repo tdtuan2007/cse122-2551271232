@@ -12,6 +12,8 @@ ex20/
 ├── index.html
 ├── css/
 │   └── style.css
+├── js/
+│   └── script.js
 └── images/
     └── hoahong.gif
 ```
@@ -19,9 +21,9 @@ ex20/
 ## Tính năng & đặc tả giao diện
 
 - Khung trưng bày `.khung-anh` nền tối `#1c2226` bo góc `12px`, chữ *"Special For You"* in nghiêng chuyển sắc vàng ánh kim (`background-clip: text`).
-- Thanh điều khiển `.thanh-nut` gồm đủ **13 nút**: `Gray`, `Xray`, `Invert`, `FlipH`, `FlipV`, `Glow`, `Shadow`, `Bold Shadow`, `DropShadow`, `Blur`, `Wave`, `Mask`, `Alpha`.
-- Mặc định chọn `Gray` (`grayscale(1)`); nhấn nút bất kỳ sẽ sáng màu xanh `#0d6efd`, cập nhật `aria-pressed` và áp dụng hiệu ứng mượt qua `transition`.
-- Hiệu ứng `Wave` sử dụng `<svg><filter id="song">` (`feTurbulence` + `feDisplacementMap`).
+- Nhóm điều khiển `.thanh-nut` (`role="group"`) gồm đủ **13 nút**: `Gray`, `Xray`, `Invert`, `FlipH`, `FlipV`, `Glow`, `Shadow`, `Bold Shadow`, `DropShadow`, `Blur`, `Wave`, `Mask`, `Alpha`; hỗ trợ điều hướng bằng phím mũi tên trái/phải.
+- Tách riêng logic JavaScript sang `js/script.js` (`defer`) với hàm `applyEffect(effectClass, activeBtn)` và thông báo `aria-live="polite"`.
+- Hiệu ứng `Wave` sử dụng `<svg><filter id="song">` (`feTurbulence` + `feDisplacementMap`), hỗ trợ `prefers-reduced-motion`.
 
 ## Minh họa bộ lọc SVG & chữ ánh kim
 
