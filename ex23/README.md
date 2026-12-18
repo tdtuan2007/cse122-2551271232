@@ -31,7 +31,7 @@ ex23/
 - Lưới 3 cột × 2 hàng, mỗi ô ảnh `.o-anh` bo góc `12px`, đổ bóng mềm và cắt tràn `overflow: hidden`.
 - Ảnh cao `180px` (`object-fit: cover`), khai báo đầy đủ `width`/`height` và `decoding="async"`; khi rê chuột kích hoạt `.o-anh:hover img { transform: scale(1.12); }`.
 - Lớp phủ `.lop-phu` dùng `position: absolute` + `linear-gradient` từ trong suốt sang tối giúp tên địa danh nổi bật, dễ đọc.
-- Responsive 2 cột (`<= 820px`) và 1 cột (`<= 540px`).
+- Responsive 2 cột (`<= 820px`) và 1 cột (`<= 540px`), hỗ trợ chế độ tối (`prefers-color-scheme: dark`) và `prefers-reduced-motion`.
 
 ## Minh họa CSS Hover Zoom
 
