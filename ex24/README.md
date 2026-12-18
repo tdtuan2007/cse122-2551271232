@@ -19,3 +19,34 @@ ex24/
 - Lưới 3 cột `grid-template-columns: repeat(3, 1fr)`, cả 3 thẻ cao bằng nhau và 3 nút hành động nằm thẳng hàng ở đáy nhờ Flexbox dọc (`flex: 1` cho danh sách quyền lợi).
 - Gói nổi bật `.plan.hot` (Pro): viền `2px solid #4f46e5`, `transform: translateY(-10px)`, bóng đổ `rgba(79, 70, 229, 0.22)`, nội dung cập nhật đúng đề mới gồm `Bootstrap 6` và nút *"Đăng ký ngay"* nền `#4f46e5` chữ trắng.
 - Responsive (`<= 768px`): lưới chuyển thành 1 cột và bỏ `translateY` của gói Pro.
+
+## Minh họa CSS nổi bật
+
+```css
+.plan.hot {
+    border: 2px solid var(--primary-indigo);
+    transform: translateY(-10px);
+    box-shadow: 0 18px 36px rgba(79, 70, 229, 0.22);
+}
+```
+
+## Hướng dẫn chạy (Usage)
+
+1. Mở trực tiếp tệp `ex24/index.html` trên trình duyệt web (hoặc chạy bằng **Live Server**).
+
+## Kiểm thử (Test Cases)
+
+- Trên desktop: 3 thẻ cao bằng nhau, gói Pro nổi lên `10px` với viền `#4f46e5` và ghi đúng `Bootstrap 6`, 3 nút thẳng hàng ở đáy.
+- Trên mobile (`<= 768px`): chuyển về 1 cột, gói Pro không bị lệch vị trí (`transform: none`).
+
+## Công nghệ sử dụng
+
+- HTML5 (Semantic Tags)
+- CSS3 thuần (CSS Variables, CSS Grid, Flexbox, `transform: translateY`, Responsive)
+
+## Tác giả (Author)
+
+- **Sinh viên**: Trịnh Đình Tuấn
+- **Mã sinh viên**: 2551271232
+- **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
+- **Repository**: https://github.com/tdtuan2007/cse122-2551271232
