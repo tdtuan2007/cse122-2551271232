@@ -18,8 +18,13 @@ ex23/
     ├── 3-thac-ban-gioc.jpg
     ├── 4-fansipan.jpg
     ├── 5-mekong.jpg
-    └── 6-phong-nha.jpg
+    ├── 6-phong-nha.jpg
+    └── screenshot.png
 ```
+
+## Ảnh minh họa (Demo)
+
+![Demo Bài 23 - Thư viện ảnh nghệ thuật Hover Zoom](images/screenshot.png)
 
 ## Tính năng & đặc tả giao diện
 
