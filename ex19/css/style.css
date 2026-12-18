@@ -80,10 +80,6 @@ body {
     font-weight: 700;
 }
 
-.highlight-italic {
-    font-style: italic;
-}
-
 @media (max-width: 740px) {
     .destination-card {
         grid-template-columns: 1fr;
