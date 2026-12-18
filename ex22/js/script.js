@@ -1,8 +1,10 @@
+const STORAGE_KEY = 'ex22-theme';
 const toggleBtn = document.getElementById('theme-toggle');
 const statusEl = document.getElementById('theme-status');
 
-const syncThemeState = () => {
-    const isDark = document.body.classList.contains('toi');
+const applyTheme = (isDark) => {
+    document.body.classList.toggle('toi', isDark);
+
     if (toggleBtn) {
         toggleBtn.setAttribute('aria-checked', String(isDark));
     }
@@ -13,11 +15,35 @@ const syncThemeState = () => {
     }
 };
 
+const loadInitialTheme = () => {
+    try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved === 'light') {
+            return false;
+        }
+        if (saved === 'dark') {
+            return true;
+        }
+    } catch {
+        // Ignore storage errors in restricted environments
+    }
+    return document.body.classList.contains('toi');
+};
+
+const saveTheme = (isDark) => {
+    try {
+        localStorage.setItem(STORAGE_KEY, isDark ? 'dark' : 'light');
+    } catch {
+        // Ignore storage errors in restricted environments
+    }
+};
+
 if (toggleBtn) {
     toggleBtn.addEventListener('click', () => {
-        document.body.classList.toggle('toi');
-        syncThemeState();
+        const nextIsDark = !document.body.classList.contains('toi');
+        applyTheme(nextIsDark);
+        saveTheme(nextIsDark);
     });
 }
 
-syncThemeState();
+applyTheme(loadInitialTheme());

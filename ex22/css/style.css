@@ -136,3 +136,15 @@ body.toi .cong-gat .knob {
         font-size: 22px;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    body,
+    .thanh-dau,
+    .cong-gat,
+    .cong-gat .knob,
+    .info-card,
+    .info-card h2,
+    .status-note {
+        transition: none;
+    }
+}
