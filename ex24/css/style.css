@@ -1,14 +1,17 @@
 :root {
     --bg-page: #f8fafc;
     --card-bg: #FFFFFF;
+    --surface-subtle: #f1f5f9;
     --border-color: #e2e8f0;
     --primary-indigo: #4f46e5;
     --primary-hover: #4338ca;
     --badge-bg: #eef2ff;
     --text-primary: #0f172a;
+    --text-body: #334155;
     --text-muted: #64748b;
     --text-light: #FFFFFF;
     --card-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    --card-shadow-hover: 0 14px 30px rgba(15, 23, 42, 0.1);
     --hot-shadow: 0 18px 36px rgba(79, 70, 229, 0.22);
 }
 
@@ -69,7 +72,7 @@ body {
 
 .plan:hover {
     transform: translateY(-4px);
-    box-shadow: 0 14px 30px rgba(15, 23, 42, 0.1);
+    box-shadow: var(--card-shadow-hover);
 }
 
 .plan.hot {
@@ -91,7 +94,7 @@ body {
     font-size: 11.5px;
     font-weight: 700;
     letter-spacing: 0.5px;
-    background-color: #f1f5f9;
+    background-color: var(--surface-subtle);
     color: var(--text-muted);
 }
 
@@ -129,8 +132,8 @@ body {
     position: relative;
     padding: 8px 0 8px 22px;
     font-size: 14.5px;
-    color: #334155;
-    border-bottom: 1px solid #f1f5f9;
+    color: var(--text-body);
+    border-bottom: 1px solid var(--surface-subtle);
 }
 
 .plan-features li:last-child {
@@ -155,13 +158,13 @@ body {
     font-size: 14.5px;
     font-weight: 700;
     border: 1px solid var(--border-color);
-    background-color: #f8fafc;
+    background-color: var(--bg-page);
     color: var(--text-primary);
     transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
 .plan-btn:hover {
-    background-color: #eef2ff;
+    background-color: var(--badge-bg);
     border-color: var(--primary-indigo);
     color: var(--primary-indigo);
 }
@@ -194,5 +197,12 @@ body {
 
     .pricing-header h1 {
         font-size: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .plan,
+    .plan-btn {
+        transition: none;
     }
 }
