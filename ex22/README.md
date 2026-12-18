@@ -12,15 +12,21 @@ ex22/
 ├── index.html
 ├── css/
 │   └── style.css
-└── js/
-    └── script.js
+├── js/
+│   └── script.js
+└── images/
+    └── screenshot.png
 ```
+
+## Ảnh minh họa (Demo)
+
+![Demo Bài 22 - Chuyển đổi giao diện Sáng / Tối](images/screenshot.png)
 
 ## Tính năng & đặc tả giao diện
 
 - Khai báo đúng 5 biến màu đặc tả trong `:root` (`--nen: #ffffff`, `--chu: #0f172a`, `--the: #f1f5f9`, `--vien: #e2e8f0`, `--nhan: #2563eb`) và ghi đè trong `body.toi` (`--nen: #0f172a`, `--chu: #e2e8f0`, `--the: #1e293b`, `--vien: #334155`, `--nhan: #60a5fa`).
 - Thanh đầu trang `.thanh-dau` gồm tiêu đề *"Chế độ Tối / Sáng"* và nút gạt `.cong-gat` có `role="switch"` + `aria-checked`.
-- Khi nhấn nút gạt, `document.body.classList.toggle('toi')` chuyển đổi mượt toàn bộ giao diện và cập nhật dòng trạng thái bên dưới.
+- Khi nhấn nút gạt, hàm `applyTheme(isDark)` chuyển đổi mượt toàn bộ giao diện qua `transition`, lưu trạng thái vào `localStorage` và cập nhật dòng chú thích bên dưới.
 
 ## Minh họa chuyển đổi bằng JavaScript
 
