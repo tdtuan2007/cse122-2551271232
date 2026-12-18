@@ -27,3 +27,36 @@ ex21/
 - Vùng `menu`: nền gradient đỏ `#C62828 → #8E0000` gồm 4 liên kết chuyên mục.
 - Vùng `main`: tiêu đề đỏ, thanh nổi bật nền vàng nhạt và khung nội dung mẫu căn giữa.
 - Vùng `qc`: xếp dọc `Qcao01.gif` và `Qcao02.gif` có đủ `width`/`height` và `decoding="async"`.
+
+## Minh họa CSS Grid Areas
+
+```css
+.portal-layout {
+    display: grid;
+    grid-template-columns: 200px 1fr 180px;
+    grid-template-areas:
+        "banner banner banner"
+        "menu main qc";
+}
+```
+
+## Hướng dẫn chạy (Usage)
+
+1. Mở trực tiếp tệp `ex21/index.html` trên trình duyệt web (hoặc chạy bằng **Live Server**).
+
+## Kiểm thử (Test Cases)
+
+- Trên desktop: hiển thị đủ 4 vùng đúng vị trí Banner (trên), Menu (trái `200px`), Main (giữa), Quảng cáo (phải).
+- Trên mobile (`<= 768px`): tự động gộp thành 1 cột theo thứ tự `banner` → `menu` → `main` → `qc`.
+
+## Công nghệ sử dụng
+
+- HTML5 (Semantic Tags: `header`, `nav`, `main`, `section`, `aside`)
+- CSS3 (CSS Variables, CSS Grid Areas, Linear Gradient, Responsive)
+
+## Tác giả (Author)
+
+- **Sinh viên**: Trịnh Đình Tuấn
+- **Mã sinh viên**: 2551271232
+- **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
+- **Repository**: https://github.com/tdtuan2007/cse122-2551271232
