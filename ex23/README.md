@@ -27,3 +27,39 @@ ex23/
 - Ảnh cao `180px` (`object-fit: cover`), khai báo đầy đủ `width`/`height` và `decoding="async"`; khi rê chuột kích hoạt `.o-anh:hover img { transform: scale(1.12); }`.
 - Lớp phủ `.lop-phu` dùng `position: absolute` + `linear-gradient` từ trong suốt sang tối giúp tên địa danh nổi bật, dễ đọc.
 - Responsive 2 cột (`<= 820px`) và 1 cột (`<= 540px`).
+
+## Minh họa CSS Hover Zoom
+
+```css
+.o-anh {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.o-anh:hover img {
+    transform: scale(1.12);
+}
+```
+
+## Hướng dẫn chạy (Usage)
+
+1. Mở trực tiếp tệp `ex23/index.html` trên trình duyệt web (hoặc chạy bằng **Live Server**).
+2. Rê chuột lên từng ô ảnh để quan sát hiệu ứng phóng to mượt mà.
+
+## Kiểm thử (Test Cases)
+
+- Rê chuột vào từng ảnh → ảnh phóng to `1.12x` mượt mà, không tràn ra ngoài khung bo góc `12px`.
+- Thu nhỏ trình duyệt xuống tablet/mobile → lưới tự động chuyển 2 cột và 1 cột.
+
+## Công nghệ sử dụng
+
+- HTML5 (Semantic Tags: `main`, `header`, `section`, `figure`, `figcaption`)
+- CSS3 (CSS Variables, CSS Grid, `transform: scale`, `overflow: hidden`, `linear-gradient`, Responsive)
+
+## Tác giả (Author)
+
+- **Sinh viên**: Trịnh Đình Tuấn
+- **Mã sinh viên**: 2551271232
+- **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
+- **Repository**: https://github.com/tdtuan2007/cse122-2551271232
