@@ -10,9 +10,15 @@ Trang **Bảng giá khoá học** bằng CSS3 thuần (không dùng Bootstrap) g
 ex24/
 ├── README.md
 ├── index.html
-└── css/
-    └── style.css
+├── css/
+│   └── style.css
+└── images/
+    └── screenshot.png
 ```
+
+## Ảnh minh họa (Demo)
+
+![Demo Bài 24 - Bảng giá dịch vụ 3 gói chuyên nghiệp](images/screenshot.png)
 
 ## Tính năng & đặc tả giao diện
 
