@@ -4,7 +4,11 @@
     --dark-red: #8E0000;
     --highlight-bg: #fff8dc;
     --highlight-border: #f3e2a9;
+    --highlight-text: #7c4a03;
     --card-bg: #FFFFFF;
+    --surface-muted: #fafafa;
+    --ads-bg: #f8fafc;
+    --accent-blue: #1565C0;
     --border-light: #dbe3ec;
     --text-color: #1f2937;
     --text-light: #FFFFFF;
@@ -55,6 +59,7 @@ body {
 .portal-banner img {
     width: 68px;
     height: auto;
+    aspect-ratio: 1 / 1;
     display: block;
     border-radius: 6px;
 }
@@ -93,9 +98,14 @@ body {
 }
 
 .portal-menu a:hover,
-.portal-menu a:focus-visible {
+.portal-menu a[aria-current="page"] {
     background-color: rgba(255, 255, 255, 0.24);
-    outline: none;
+}
+
+.portal-menu a:focus-visible {
+    background-color: rgba(255, 255, 255, 0.28);
+    outline: 2px solid var(--text-light);
+    outline-offset: 2px;
 }
 
 .portal-main {
@@ -117,7 +127,7 @@ body {
     border-radius: 6px;
     font-size: 14px;
     font-weight: 600;
-    color: #7c4a03;
+    color: var(--highlight-text);
 }
 
 .prompt-label {
@@ -130,7 +140,7 @@ body {
     border-radius: 8px;
     padding: 26px 20px;
     text-align: center;
-    background-color: #fafafa;
+    background-color: var(--surface-muted);
 }
 
 .sample-title {
@@ -143,18 +153,22 @@ body {
 .sample-subtitle {
     margin: 0;
     font-size: 16px;
-    color: #1565C0;
+    color: var(--accent-blue);
 }
 
 .portal-ads {
     grid-area: qc;
-    background-color: #f8fafc;
+    background-color: var(--ads-bg);
     border-left: 1px solid var(--border-light);
     padding: 18px 14px;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 16px;
+}
+
+.ad-card {
+    margin: 0;
 }
 
 .portal-ads img {
@@ -191,5 +205,11 @@ body {
         flex-direction: row;
         justify-content: center;
         flex-wrap: wrap;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .portal-menu a {
+        transition: none;
     }
 }
