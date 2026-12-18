@@ -9,9 +9,62 @@
 </head>
 <body class="bg-1 py-7">
     <main class="container">
-        <header class="mb-7">
-            <h1 class="fs-lg fw-bold mb-0">Đăng ký Câu lạc bộ Lập trình Web</h1>
-        </header>
+        <article class="card club-card shadow-sm mx-auto">
+            <header class="card-header bg-success fg-contrast-success fw-bold fs-lg">
+                <h1 class="fs-lg fw-bold mb-0" id="club-form-title">Đăng ký Câu lạc bộ Lập trình Web</h1>
+            </header>
+
+            <div class="card-body p-7">
+                <form id="frmClb" class="row g-5" data-bs-validate>
+                    <div class="md:col-6 form-field">
+                        <label for="hoTen" class="form-label fw-semibold">Họ và tên</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="hoTen"
+                            name="hoTen"
+                            placeholder="Nguyễn Văn A"
+                            required
+                        >
+                    </div>
+
+                    <div class="md:col-6 form-field">
+                        <label for="maSv" class="form-label fw-semibold">Mã sinh viên</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="maSv"
+                            name="maSv"
+                            placeholder="2251172001"
+                            required
+                        >
+                    </div>
+
+                    <div class="md:col-6 form-field">
+                        <label for="email" class="form-label fw-semibold">Email</label>
+                        <input
+                            type="email"
+                            class="form-control"
+                            id="email"
+                            name="email"
+                            placeholder="sv@tlu.edu.vn"
+                            required
+                        >
+                    </div>
+
+                    <div class="md:col-6 form-field">
+                        <label for="lop" class="form-label fw-semibold">Lớp</label>
+                        <select id="lop" name="lop" class="form-control">
+                            <option value="64KTPM1">64KTPM1</option>
+                            <option value="64KTPM2">64KTPM2</option>
+                            <option value="64CNTT1">64CNTT1</option>
+                            <option value="64HTTT1">64HTTT1</option>
+                        </select>
+                    </div>
+
+                </form>
+            </div>
+        </article>
     </main>
 
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
