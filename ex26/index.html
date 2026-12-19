@@ -9,7 +9,7 @@
 </head>
 <body class="bg-1 py-7">
     <main class="container">
-        <article class="card club-card shadow-sm mx-auto">
+        <article class="card club-card shadow-sm mx-auto" aria-labelledby="club-form-title">
             <header class="card-header bg-success fg-contrast-success fw-bold fs-lg">
                 <h1 class="fs-lg fw-bold mb-0" id="club-form-title">Đăng ký Câu lạc bộ Lập trình Web</h1>
             </header>
@@ -24,6 +24,8 @@
                             id="hoTen"
                             name="hoTen"
                             placeholder="Nguyễn Văn A"
+                            autocomplete="name"
+                            aria-required="true"
                             required
                         >
                     </div>
@@ -36,6 +38,8 @@
                             id="maSv"
                             name="maSv"
                             placeholder="2251172001"
+                            autocomplete="off"
+                            aria-required="true"
                             required
                         >
                     </div>
@@ -48,6 +52,8 @@
                             id="email"
                             name="email"
                             placeholder="sv@tlu.edu.vn"
+                            autocomplete="email"
+                            aria-required="true"
                             required
                         >
                     </div>
@@ -97,6 +103,7 @@
                             class="check"
                             id="camKet"
                             name="camKet"
+                            aria-required="true"
                             checked
                             required
                         >
@@ -109,7 +116,7 @@
                     </div>
                 </form>
 
-                <div id="ketQua" class="alert theme-success mt-5 mb-0 d-none"></div>
+                <div id="ketQua" class="alert theme-success mt-5 mb-0 d-none" role="alert" aria-live="polite"></div>
             </div>
         </article>
     </main>
