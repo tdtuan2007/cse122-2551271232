@@ -11,3 +11,9 @@
     outline: 2px solid var(--focus-ring-primary);
     outline-offset: 2px;
 }
+
+@media (max-width: 575.98px) {
+    .card-body {
+        padding: 1.25rem;
+    }
+}
