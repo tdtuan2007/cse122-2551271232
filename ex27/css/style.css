@@ -24,3 +24,9 @@
     outline: 2px solid var(--focus-ring-danger);
     outline-offset: 2px;
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .scenic-card {
+        transition: none;
+    }
+}
