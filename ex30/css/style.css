@@ -37,3 +37,13 @@
     transform: translateY(-2px);
     box-shadow: var(--kpi-hover-shadow);
 }
+
+@media (max-width: 767.98px) {
+    .dashboard-row {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+}
