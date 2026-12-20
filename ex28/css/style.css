@@ -1,0 +1,15 @@
+:root {
+    --travel-max-width: 900px;
+    --carousel-height: 360px;
+    --carousel-height-mobile: 240px;
+    --focus-ring-primary: #0d6efd;
+}
+
+.travel-container {
+    max-width: var(--travel-max-width);
+}
+
+.carousel-photo {
+    height: var(--carousel-height);
+    object-fit: cover;
+}
