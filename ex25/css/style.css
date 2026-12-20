@@ -47,3 +47,9 @@ main {
     outline: 2px solid var(--focus-outline);
     outline-offset: 2px;
 }
+
+@media (max-width: 767.98px) {
+    .hero-banner h1 {
+        font-size: 1.75rem;
+    }
+}
