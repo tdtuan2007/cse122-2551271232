@@ -22,3 +22,28 @@ main {
     height: var(--card-img-height);
     object-fit: cover;
 }
+
+.destination-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--card-hover-shadow);
+}
+
+.destination-card .card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.destination-card .card-text {
+    flex: 1;
+}
+
+.nav-link:focus-visible,
+.btn-outline:focus-visible,
+.navbar-toggler:focus-visible {
+    outline: 2px solid var(--focus-outline);
+    outline-offset: 2px;
+}
