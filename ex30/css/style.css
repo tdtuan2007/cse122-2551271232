@@ -1,0 +1,15 @@
+:root {
+    --sidebar-width: 230px;
+    --progress-height: 6px;
+    --kpi-hover-shadow: 0 10px 22px rgba(15, 23, 42, 0.08);
+    --focus-ring-primary: #0d6efd;
+}
+
+.sidebar {
+    width: var(--sidebar-width);
+    flex-shrink: 0;
+}
+
+.progress {
+    --bs-progress-height: var(--progress-height);
+}
