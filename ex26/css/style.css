@@ -14,3 +14,9 @@
     outline: 2px solid var(--focus-ring-success);
     outline-offset: 2px;
 }
+
+@media (max-width: 575.98px) {
+    .club-card .card-body {
+        padding: 1.25rem;
+    }
+}
