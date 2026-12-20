@@ -6,3 +6,11 @@
 .club-card {
     max-width: var(--club-card-max-width);
 }
+
+.btn-solid:focus-visible,
+.form-control:focus-visible,
+.radio:focus-visible,
+.check:focus-visible {
+    outline: 2px solid var(--focus-ring-success);
+    outline-offset: 2px;
+}
