@@ -4,17 +4,34 @@ const fullNameInput = document.getElementById('hoTen');
 const studentIdInput = document.getElementById('maSv');
 const classSelect = document.getElementById('lop');
 
+const hideResult = () => {
+    if (!resultBox) {
+        return;
+    }
+    resultBox.textContent = '';
+    resultBox.classList.add('d-none');
+};
+
+const showResult = (message) => {
+    if (!resultBox) {
+        return;
+    }
+    resultBox.textContent = message;
+    resultBox.classList.remove('d-none');
+};
+
 const getSelectedSkill = () => {
     const selected = clubForm?.querySelector('input[name="kn"]:checked');
     return selected ? selected.value : 'Chưa chọn';
 };
 
-if (clubForm && resultBox) {
+if (clubForm) {
     clubForm.addEventListener('submit', (event) => {
         event.preventDefault();
 
         if (!clubForm.checkValidity()) {
             clubForm.reportValidity();
+            hideResult();
             return;
         }
 
@@ -23,7 +40,15 @@ if (clubForm && resultBox) {
         const lop = classSelect.value;
         const kyNang = getSelectedSkill();
 
-        resultBox.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
-        resultBox.classList.remove('d-none');
+        if (!hoTen || !maSv) {
+            hideResult();
+            return;
+        }
+
+        showResult(`Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`);
+    });
+
+    clubForm.addEventListener('reset', () => {
+        hideResult();
     });
 }
