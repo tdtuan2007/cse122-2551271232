@@ -20,3 +20,13 @@
         padding: 1.25rem;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --focus-ring-success: #4ade80;
+    }
+
+    .club-card {
+        border-color: #334155;
+    }
+}
