@@ -1,4 +1,6 @@
 const sidebarNav = document.getElementById('sidebar-nav');
+const addBtn = document.getElementById('btn-add-assignment');
+const noticeEl = document.getElementById('admin-notice');
 
 if (sidebarNav) {
     const links = Array.from(sidebarNav.querySelectorAll('.nav-link'));
@@ -21,5 +23,14 @@ if (sidebarNav) {
                 link.removeAttribute('aria-current');
             }
         });
+    });
+}
+
+if (addBtn && noticeEl) {
+    let taskCount = 0;
+    addBtn.addEventListener('click', () => {
+        taskCount += 1;
+        noticeEl.textContent = `Đã mở mẫu tạo bài tập mới (lượt #${taskCount}) cho học phần CSE122.`;
+        noticeEl.classList.remove('d-none');
     });
 }

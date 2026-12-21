@@ -64,3 +64,10 @@
         color: #f8fafc;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .sidebar .nav-link,
+    .kpi-card {
+        transition: none;
+    }
+}
