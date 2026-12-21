@@ -25,6 +25,17 @@
     outline-offset: 2px;
 }
 
+@media (prefers-color-scheme: dark) {
+    :root {
+        --scenic-hover-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+        --focus-ring-danger: #f87171;
+    }
+
+    .scenic-card {
+        border-color: #334155;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     .scenic-card {
         transition: none;
