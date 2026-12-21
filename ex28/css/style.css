@@ -14,6 +14,11 @@
     object-fit: cover;
 }
 
+.caption-box {
+    max-width: 85%;
+    backdrop-filter: blur(2px);
+}
+
 .nav-link:focus-visible,
 .btn-icon:focus-visible,
 .carousel-indicators button:focus-visible {
