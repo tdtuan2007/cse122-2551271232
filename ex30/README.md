@@ -1,0 +1,43 @@
+# Bài 30: Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6)
+
+## Mô tả (Description)
+
+Giao diện **"Bảng điều khiển quản trị – CSE.TLU Admin"** toàn màn hình bằng **Bootstrap 6 (`6.0.0-alpha.2`)**, tổng hợp bố cục Sidebar cố định `230px`, 4 thẻ chỉ số thống kê KPI kèm thanh tiến độ `6px`, và danh sách **Tiến độ theo chương** dạng `list-group-flush` kèm huy hiệu màu tương phản.
+
+## Ảnh minh họa (Demo)
+
+![Demo Bài 30 - Bảng điều khiển quản trị CSE.TLU Admin](images/screenshot.png)
+
+## Cấu trúc thư mục
+
+```text
+ex30/
+├── README.md
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+└── images/
+    ├── favicon.svg
+    └── screenshot.png
+```
+
+## Tính năng & đặc tả giao diện
+
+- Khung toàn màn hình `.container-fluid.px-0 > .row.g-0.min-vh-100`.
+- Sidebar `aside.sidebar.bg-inverse.fg-white.p-5` (`width: 230px`) gồm tiêu đề `CSE.TLU Admin` và menu dọc 4 mục (`Tổng quan`, `Sinh viên`, `Bài tập`, `Báo cáo`).
+- Nội dung chính `main.col.p-7`: tiêu đề `Bảng điều khiển học phần Web`, nút `.btn-solid.theme-primary.btn-sm` *"+ Thêm bài tập"*, 4 thẻ KPI (`128`, `96`, `32`, `7.8`) với `.progress` cao `6px` (`--bs-progress-height: 6px`) và khối `Tiến độ theo chương` gồm 4 dòng với 4 huy hiệu màu (`Hoàn thành 100%`, `Đang học 85%`, `Đang học 70%`, `Mới mở 50%`).
+- Tích hợp `js/script.js` (`type="module"`) chuyển trạng thái active trên menu Sidebar và hiển thị phản hồi khi bấm nút `+ Thêm bài tập`.
+
+## Cài đặt (Installation)
+
+```bash
+git clone https://github.com/tdtuan2007/cse122-2551271232.git
+cd cse122-2551271232
+```
+
+## Hướng dẫn chạy (Usage)
+
+1. Mở tệp `ex30/index.html` trên trình duyệt web hoặc chạy qua **Live Server**.
+2. Thử chuyển mục trong Sidebar, bấm nút **+ Thêm bài tập** và thu hẹp cửa sổ dưới `768px` để kiểm tra chế độ responsive.
