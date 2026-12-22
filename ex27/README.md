@@ -32,6 +32,16 @@ ex27/
 - Hộp thoại `<dialog class="dialog" id="md">` lắng nghe sự kiện `show.bs.dialog` trong `js/script.js` (`type="module"`), đọc `data-title` và `data-info` từ `event.relatedTarget` để hiển thị lịch trình & chi phí tương ứng.
 - Accordion `.accordion.theme-primary#ac` gồm 2 mục `<details class="accordion-item" name="ac">` (mục 1 *Kinh nghiệm du lịch* mặc định `open`, mục 2 *Chi phí dự kiến* mặc định đóng).
 
+## Minh họa mã nguồn
+
+```js
+detailDialog.addEventListener('show.bs.dialog', (event) => {
+    const triggerBtn = event.relatedTarget;
+    dialogTitle.textContent = triggerBtn.dataset.title;
+    dialogBody.textContent = triggerBtn.dataset.info;
+});
+```
+
 ## Cài đặt (Installation)
 
 ```bash
@@ -43,3 +53,22 @@ cd cse122-2551271232
 
 1. Mở tệp `ex27/index.html` qua **Live Server** (khuyến nghị dùng HTTP server vì ES Module `type="module"`).
 2. Nhấn nút **Chi tiết** trên từng thẻ để mở hộp thoại động và nhấn các mục Accordion bên dưới để kiểm tra chế độ đóng mở độc quyền.
+
+## Kiểm thử (Test Cases)
+
+- Nhấn **Chi tiết** trên cả 3 địa danh → hộp thoại `#md` hiển thị đúng tên và lịch trình/giá vé riêng của từng nơi, bấm **Đóng** hoặc phím `Esc` đóng hộp thoại mượt mà.
+- Nhấn mục **Chi phí dự kiến** → tự mở ra đồng thời tự đóng mục **Kinh nghiệm du lịch**.
+- Thu nhỏ màn hình: 3 cột (`>= 1024px`), 2 cột (`576px–1023px`), 1 cột (`< 576px`).
+
+## Công nghệ sử dụng
+
+- HTML5 (`<dialog>`, `<details>`/`<summary>`, Inline SVG)
+- Bootstrap 6 (`6.0.0-alpha.2`, Dialog & Accordion)
+- CSS3 & JavaScript ES Module (`show.bs.dialog`)
+
+## Tác giả (Author)
+
+- **Sinh viên**: Trịnh Đình Tuấn
+- **Mã sinh viên**: 2551271232
+- **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
+- **Repository**: https://github.com/tdtuan2007/cse122-2551271232
