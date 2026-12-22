@@ -32,6 +32,19 @@ ex26/
   - Hàng 4–6: Mục tiêu tham gia (`textarea`), checkbox `.check` cam kết, nút `Nhập lại` (`.btn-solid.theme-secondary`) và `Đăng ký ngay` (`.btn-solid.theme-success`).
 - JavaScript (`js/script.js` nạp bằng `defer`) chặn reload, gọi `checkValidity()`, hiện thông báo thành công vào `#ketQua` và tự ẩn khi bấm `Nhập lại`.
 
+## Minh họa mã nguồn
+
+```js
+clubForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    if (!clubForm.checkValidity()) {
+        clubForm.reportValidity();
+        return;
+    }
+    showResult(`Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`);
+});
+```
+
 ## Cài đặt (Installation)
 
 ```bash
@@ -43,3 +56,22 @@ cd cse122-2551271232
 
 1. Mở tệp `ex26/index.html` trên trình duyệt web hoặc chạy qua **Live Server**.
 2. Điền đầy đủ thông tin và nhấn **Đăng ký ngay** để xem thông báo xác nhận, hoặc nhấn **Nhập lại** để đặt lại form.
+
+## Kiểm thử (Test Cases)
+
+- Để trống Họ tên hoặc nhập Email sai định dạng rồi bấm **Đăng ký ngay** → trình duyệt báo lỗi validation và không hiện `#ketQua`.
+- Nhập đủ thông tin hợp lệ → hiện hộp xanh `.alert.theme-success` đúng định dạng `"Đăng ký thành công: Họ tên (Mã SV - Lớp) | Kỹ năng: ..."`.
+- Bấm **Nhập lại** → xóa dữ liệu và ẩn lại hộp `#ketQua`.
+
+## Công nghệ sử dụng
+
+- HTML5 (Form, `fieldset`/`legend`, `autocomplete`, ARIA)
+- Bootstrap 6 (`6.0.0-alpha.2`, `data-bs-validate`)
+- CSS3 & JavaScript (ES6+, `defer`)
+
+## Tác giả (Author)
+
+- **Sinh viên**: Trịnh Đình Tuấn
+- **Mã sinh viên**: 2551271232
+- **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
+- **Repository**: https://github.com/tdtuan2007/cse122-2551271232
