@@ -32,6 +32,18 @@ ex28/
 - Hộp chú thích tự dựng bằng tiện ích Bootstrap 6 (`position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white`) kết hợp hàng điều khiển `.carousel-overlay-controls` (nút Trước, 3 chỉ mục, nút Tiếp).
 - Cụm `ul.nav.nav-pills` căn giữa bằng `.d-flex.justify-content-center.mt-9` chuyển đổi 3 vùng `.tab-pane` (`#t1`, `#t2`, `#t3`) trong `.tab-content.bg-body.border.p-7.mt-5.rounded.shadow-sm`.
 
+## Minh họa mã nguồn
+
+```html
+<div id="trinh" class="carousel carousel-overlay slide rounded overflow-hidden shadow" data-bs-autoplay="true">
+    <div class="carousel-inner">
+        <div class="carousel-item position-relative active">
+            <img src="images/1-vinh-ha-long.jpg" class="d-block w-100 carousel-photo" alt="Vịnh Hạ Long">
+        </div>
+    </div>
+</div>
+```
+
 ## Cài đặt (Installation)
 
 ```bash
@@ -43,3 +55,22 @@ cd cse122-2551271232
 
 1. Mở tệp `ex28/index.html` trên trình duyệt web hoặc chạy qua **Live Server**.
 2. Dùng nút lùi/tiến hoặc 3 chấm chỉ mục để chuyển ảnh, và bấm lần lượt 3 tab **Giới thiệu**, **Lịch trình**, **Chi phí**.
+
+## Kiểm thử (Test Cases)
+
+- Carousel tự chạy hoặc chuyển mượt khi bấm nút `<`, `>` hay chấm chỉ mục `0`/`1`/`2`.
+- Bấm tab **Lịch trình** và **Chi phí** → nội dung khung `.tab-content` chuyển đổi đúng văn bản tương ứng.
+- Trên mobile (`< 576px`): chiều cao ảnh co gọn về `240px`, chú thích hiển thị gọn không che nút điều khiển.
+
+## Công nghệ sử dụng
+
+- HTML5 (Semantic Tags, ARIA `tablist`/`tab`/`tabpanel`)
+- Bootstrap 6 (`6.0.0-alpha.2`, Carousel `scroll-snap`, Nav Pills & Tabs)
+- CSS3 (CSS Variables, Responsive)
+
+## Tác giả (Author)
+
+- **Sinh viên**: Trịnh Đình Tuấn
+- **Mã sinh viên**: 2551271232
+- **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
+- **Repository**: https://github.com/tdtuan2007/cse122-2551271232
