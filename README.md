@@ -27,6 +27,7 @@ cse122-2551271232/
 - **Chương 1 (`ex01/` – `ex11/`)**: HTML5 cơ bản, bảng, biểu mẫu, thẻ ngữ nghĩa `figure`/`figcaption`.
 - **Chương 2 (`ex12/` – `ex17/`)**: Lập trình tương tác với JavaScript (Lịch bloc, Đồng hồ `setInterval`, Kỳ quan, Calculator, To-do List, Form Validation).
 - **Chương 3 (`ex18/` – `ex24/`)**: CSS3 hiện đại (Multi-column, `filter`/SVG Filter, CSS Grid Areas, Dark/Light Theme với CSS Variables, Hover Zoom, Pricing Table).
+- **Chương 4 (`ex25/` – `ex30/`)**: Thiết kế giao diện Responsive với **Bootstrap 6 (`6.0.0-alpha.2`)** (Navbar Drawer & Grid, Form CLB, Card/Dialog/Accordion, Carousel & Nav Pills, Tables & Pagination, Admin Dashboard).
 
 ## Công nghệ sử dụng
 
