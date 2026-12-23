@@ -50,7 +50,21 @@
         --focus-ring-primary: #60a5fa;
     }
 
+    body.bg-1 {
+        background-color: var(--dark-page-bg);
+        color: var(--dark-text-color);
+    }
+
     .tab-content {
-        border-color: #334155;
+        background-color: var(--dark-panel-bg);
+        border-color: var(--dark-panel-border);
+        color: var(--dark-text-color);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nav-link,
+    .carousel-item {
+        transition: none;
     }
 }
