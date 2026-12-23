@@ -35,10 +35,13 @@ ex27/
 ## Minh họa mã nguồn
 
 ```js
+const getPlaceDetails = (triggerBtn) => ({
+    title: triggerBtn?.dataset?.title?.trim() || DEFAULT_TITLE,
+    info: triggerBtn?.dataset?.info?.trim() || DEFAULT_INFO
+});
+
 detailDialog.addEventListener('show.bs.dialog', (event) => {
-    const triggerBtn = event.relatedTarget;
-    dialogTitle.textContent = triggerBtn.dataset.title;
-    dialogBody.textContent = triggerBtn.dataset.info;
+    updateDialogContent(event?.relatedTarget ?? null);
 });
 ```
 
