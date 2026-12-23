@@ -26,7 +26,14 @@
         --focus-ring-primary: #60a5fa;
     }
 
+    body.bg-1 {
+        background-color: var(--dark-page-bg);
+        color: var(--dark-text-color);
+    }
+
     .card {
-        border-color: #334155;
+        background-color: var(--dark-card-bg);
+        border-color: var(--dark-border-color);
+        color: var(--dark-text-color);
     }
 }
