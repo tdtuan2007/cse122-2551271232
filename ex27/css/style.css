@@ -34,8 +34,18 @@
         --focus-ring-danger: #f87171;
     }
 
-    .scenic-card {
-        border-color: #334155;
+    body.bg-1 {
+        background-color: var(--dark-page-bg);
+        color: var(--dark-text-color);
+    }
+
+    .scenic-card,
+    .accordion,
+    .accordion-item,
+    .dialog {
+        background-color: var(--dark-card-bg);
+        border-color: var(--dark-card-border);
+        color: var(--dark-text-color);
     }
 }
 
