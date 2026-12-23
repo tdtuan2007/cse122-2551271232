@@ -1,5 +1,4 @@
 :root {
-    --scenic-img-height: 175px;
     --scenic-hover-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
     --focus-ring-danger: #dc3545;
     --dark-page-bg: #0f172a;
@@ -9,7 +8,7 @@
 }
 
 .card-img-top {
-    height: var(--scenic-img-height);
+    height: 175px;
     object-fit: cover;
 }
 
