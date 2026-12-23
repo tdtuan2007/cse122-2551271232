@@ -18,8 +18,8 @@ cse122-2551271232/
     ├── README.md       # Tài liệu mô tả, hướng dẫn chạy & kiểm thử từng bài
     ├── index.html      # Tài liệu HTML5 ngữ nghĩa
     ├── css/style.css   # Bảng màu :root, Flexbox/Grid, Responsive
-    ├── js/script.js    # Xử lý tương tác JavaScript (nếu có)
-    └── images/         # Tài nguyên hình ảnh & ảnh chụp minh họa
+    ├── js/script.js    # Tệp JS tương tác (chỉ có ở các bài cần xử lý JS riêng)
+    └── images/         # Tài nguyên hình ảnh & ảnh chụp minh họa (nếu có)
 ```
 
 ## Nội dung các chương
