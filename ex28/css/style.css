@@ -3,6 +3,10 @@
     --carousel-height: 360px;
     --carousel-height-mobile: 240px;
     --focus-ring-primary: #0d6efd;
+    --dark-page-bg: #0f172a;
+    --dark-panel-bg: #1e293b;
+    --dark-panel-border: #334155;
+    --dark-text-color: #f8fafc;
 }
 
 .travel-container {
