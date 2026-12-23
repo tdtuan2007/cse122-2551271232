@@ -28,9 +28,9 @@ ex27/
 
 ## Tính năng & đặc tả giao diện
 
-- Lưới 3 thẻ địa danh `.row.g-7` (`sm:col-6 lg:col-4`): **Hang Sơn Đoòng**, **Đồng bằng sông Cửu Long**, **Động Phong Nha** với ảnh `.card-img-top` cao `175px` (`object-fit: cover`) và nút đỏ `.btn-solid.theme-danger.mt-auto.w-100` *"Chi tiết"*.
-- Hộp thoại `<dialog class="dialog" id="md">` lắng nghe sự kiện `show.bs.dialog` trong `js/script.js` (`type="module"`), đọc `data-title` và `data-info` từ `event.relatedTarget` để hiển thị lịch trình & chi phí tương ứng.
-- Accordion `.accordion.theme-primary#ac` gồm 2 mục `<details class="accordion-item" name="ac">` (mục 1 *Kinh nghiệm du lịch* mặc định `open`, mục 2 *Chi phí dự kiến* mặc định đóng).
+- Lưới 3 thẻ địa danh `.row.g-7` (`sm:col-6 lg:col-4`): **Hang Sơn Đoòng**, **Đồng bằng sông Cửu Long**, **Động Phong Nha** với ảnh `.card-img-top` cao `175px` (`object-fit: cover` viết trực tiếp trong `css/style.css`) và nút đỏ `.btn-solid.theme-danger.mt-auto.w-100` *"Chi tiết"*.
+- Hộp thoại `<dialog class="dialog" id="md">` lắng nghe sự kiện `show.bs.dialog` trong `js/script.js` (`type="module"`), đọc an toàn `data-title` và `data-info` từ `event.relatedTarget` để hiển thị lịch trình & chi phí tương ứng.
+- Accordion `.accordion.theme-primary#ac` gồm 2 mục `<details class="accordion-item" name="ac">` (mục 1 *Kinh nghiệm du lịch* mặc định `open`, mục 2 *Chi phí dự kiến* mặc định đóng), hỗ trợ chế độ nền tối `prefers-color-scheme: dark`.
 
 ## Minh họa mã nguồn
 
