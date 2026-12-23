@@ -1,6 +1,10 @@
 :root {
     --table-min-width: 640px;
     --focus-ring-primary: #0d6efd;
+    --dark-page-bg: #0f172a;
+    --dark-card-bg: #1e293b;
+    --dark-border-color: #334155;
+    --dark-text-color: #f8fafc;
 }
 
 .table {
