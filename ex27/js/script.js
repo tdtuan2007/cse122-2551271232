@@ -5,10 +5,11 @@ const dialogBody = document.getElementById('mdBody');
 const DEFAULT_TITLE = 'Chi tiết địa danh';
 const DEFAULT_INFO = 'Đang cập nhật thông tin chi tiết.';
 
-const getPlaceDetails = (triggerBtn) => ({
-    title: triggerBtn.dataset.title || DEFAULT_TITLE,
-    info: triggerBtn.dataset.info || DEFAULT_INFO
-});
+const getPlaceDetails = (triggerBtn) => {
+    const title = triggerBtn?.dataset?.title?.trim() || DEFAULT_TITLE;
+    const info = triggerBtn?.dataset?.info?.trim() || DEFAULT_INFO;
+    return { title, info };
+};
 
 const updateDialogContent = (triggerBtn) => {
     if (!triggerBtn || !dialogTitle || !dialogBody) {
@@ -22,6 +23,6 @@ const updateDialogContent = (triggerBtn) => {
 
 if (detailDialog) {
     detailDialog.addEventListener('show.bs.dialog', (event) => {
-        updateDialogContent(event.relatedTarget);
+        updateDialogContent(event?.relatedTarget ?? null);
     });
 }
