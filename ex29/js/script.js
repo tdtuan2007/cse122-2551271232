@@ -6,26 +6,30 @@ const setNavDisabled = (item, isDisabled) => {
     }
     const link = item.querySelector('.page-link');
     item.classList.toggle('disabled', isDisabled);
-    if (link) {
-        if (isDisabled) {
-            link.setAttribute('tabindex', '-1');
-            link.setAttribute('aria-disabled', 'true');
-        } else {
-            link.removeAttribute('tabindex');
-            link.removeAttribute('aria-disabled');
-        }
+
+    if (!link) {
+        return;
+    }
+    if (isDisabled) {
+        link.setAttribute('tabindex', '-1');
+        link.setAttribute('aria-disabled', 'true');
+    } else {
+        link.removeAttribute('tabindex');
+        link.removeAttribute('aria-disabled');
     }
 };
 
 const syncPageItemState = (item, isCurrent) => {
-    const link = item.querySelector('.page-link');
-    item.classList.toggle('active', isCurrent);
-    if (link) {
-        if (isCurrent) {
-            link.setAttribute('aria-current', 'page');
-        } else {
-            link.removeAttribute('aria-current');
-        }
+    const link = item?.querySelector('.page-link');
+    item?.classList.toggle('active', isCurrent);
+
+    if (!link) {
+        return;
+    }
+    if (isCurrent) {
+        link.setAttribute('aria-current', 'page');
+    } else {
+        link.removeAttribute('aria-current');
     }
 };
 
@@ -37,17 +41,22 @@ if (paginationList) {
     let currentPage = 1;
 
     const setActivePage = (pageNum) => {
+        if (totalPages === 0 || !Number.isInteger(pageNum)) {
+            return;
+        }
         currentPage = Math.max(1, Math.min(totalPages, pageNum));
+
         pageItems.forEach((item) => {
-            const num = Number.parseInt(item.dataset.page, 10);
+            const num = Number.parseInt(item?.dataset?.page ?? '', 10);
             syncPageItemState(item, num === currentPage);
         });
+
         setNavDisabled(prevItem, currentPage === 1);
         setNavDisabled(nextItem, currentPage === totalPages);
     };
 
     paginationList.addEventListener('click', (event) => {
-        const link = event.target.closest('.page-link');
+        const link = event?.target?.closest?.('.page-link');
         if (!link) {
             return;
         }
@@ -58,11 +67,15 @@ if (paginationList) {
             return;
         }
 
-        if (item.dataset.page) {
-            setActivePage(Number.parseInt(item.dataset.page, 10));
-        } else if (item.dataset.nav === 'prev') {
+        const rawPage = item.dataset?.page;
+        if (rawPage) {
+            const targetPage = Number.parseInt(rawPage, 10);
+            if (Number.isInteger(targetPage)) {
+                setActivePage(targetPage);
+            }
+        } else if (item.dataset?.nav === 'prev') {
             setActivePage(currentPage - 1);
-        } else if (item.dataset.nav === 'next') {
+        } else if (item.dataset?.nav === 'next') {
             setActivePage(currentPage + 1);
         }
     });
