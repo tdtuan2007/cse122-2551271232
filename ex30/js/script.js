@@ -3,6 +3,10 @@ const addBtn = document.getElementById('btn-add-assignment');
 const noticeEl = document.getElementById('admin-notice');
 
 const setActiveSidebarLink = (links, activeLink) => {
+    if (!Array.isArray(links) || links.length === 0 || !activeLink) {
+        return;
+    }
+
     links.forEach((link) => {
         const isCurrent = link === activeLink;
         link.classList.toggle('active', isCurrent);
@@ -18,6 +22,9 @@ const setActiveSidebarLink = (links, activeLink) => {
 };
 
 const showAdminNotice = (element, message) => {
+    if (!element || !message) {
+        return;
+    }
     element.textContent = message;
     element.classList.remove('d-none');
 };
@@ -26,8 +33,8 @@ if (sidebarNav) {
     const links = Array.from(sidebarNav.querySelectorAll('.nav-link'));
 
     sidebarNav.addEventListener('click', (event) => {
-        const clicked = event.target.closest('.nav-link');
-        if (!clicked) {
+        const clicked = event?.target?.closest?.('.nav-link');
+        if (!clicked || links.length === 0) {
             return;
         }
         setActiveSidebarLink(links, clicked);
