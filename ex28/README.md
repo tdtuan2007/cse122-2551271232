@@ -16,8 +16,6 @@ ex28/
 ├── index.html
 ├── css/
 │   └── style.css
-├── js/
-│   └── script.js
 └── images/
     ├── 1-vinh-ha-long.jpg
     ├── 2-son-doong.jpg
@@ -33,7 +31,7 @@ ex28/
 - Carousel `div#trinh.carousel.carousel-overlay.slide.rounded.overflow-hidden.shadow` (`data-bs-autoplay="true"`) gồm 3 ảnh cao `360px` (`object-fit: cover`): **Vịnh Hạ Long**, **Hang Sơn Đoòng**, **Thác Bản Giốc**.
 - Hộp chú thích tự dựng bằng tiện ích Bootstrap 6 (`position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white`) kết hợp hàng điều khiển `.carousel-overlay-controls` (nút Trước, 3 chỉ mục, nút Tiếp).
 - Cụm `ul.nav.nav-pills` căn giữa bằng `.d-flex.justify-content-center.mt-9` chuyển đổi 3 vùng `.tab-pane` (`#t1`, `#t2`, `#t3`) trong `.tab-content.bg-body.border.p-7.mt-5.rounded.shadow-sm`.
-- Tệp `js/script.js` (`type="module"`) bổ sung điều hướng bàn phím (`ArrowLeft`/`ArrowRight`) cho các tab WAI-ARIA, trình chiếu ảnh Carousel, đồng bộ `aria-current="true"` và hỗ trợ chế độ nền tối `prefers-color-scheme: dark`.
+- Khối `<script type="module">` ở cuối `index.html` (tuân thủ cấu trúc nộp bài chuẩn của đề) bổ sung điều hướng bàn phím (`ArrowLeft`/`ArrowRight`) cho các tab WAI-ARIA, Carousel, đồng bộ `aria-current="true"`, cùng hỗ trợ chế độ nền tối `prefers-color-scheme: dark`.
 
 ## Minh họa mã nguồn
 
@@ -79,3 +77,4 @@ cd cse122-2551271232
 - **Mã sinh viên**: 2551271232
 - **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
 - **Repository**: https://github.com/tdtuan2007/cse122-2551271232
+- **Ghi chú & Giấy phép**: Bài tập sử dụng Bootstrap `6.0.0-alpha.2` (phiên bản alpha theo đề cập nhật 10/12/2026); mã nguồn phát hành theo giấy phép **MIT** phục vụ học tập.
