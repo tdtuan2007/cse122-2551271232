@@ -28,7 +28,7 @@ ex30/
 - Khung toàn màn hình `.container-fluid.px-0 > .row.g-0.min-vh-100`.
 - Sidebar `aside.sidebar.bg-inverse.fg-white.p-5` (`width: 230px`) gồm tiêu đề `CSE.TLU Admin` và menu dọc 4 mục (`Tổng quan`, `Sinh viên`, `Bài tập`, `Báo cáo`).
 - Nội dung chính `main.col.p-7`: tiêu đề `Bảng điều khiển học phần Web`, nút `.btn-solid.theme-primary.btn-sm` *"+ Thêm bài tập"*, 4 thẻ KPI (`128`, `96`, `32`, `7.8`) với `.progress` cao `6px` (`--bs-progress-height: 6px`) và khối `Tiến độ theo chương` gồm 4 dòng với 4 huy hiệu màu (`Hoàn thành 100%`, `Đang học 85%`, `Đang học 70%`, `Mới mở 50%`).
-- Tích hợp `js/script.js` (`type="module"`) chuyển trạng thái active trên menu Sidebar và hiển thị phản hồi khi bấm nút `+ Thêm bài tập`.
+- Tích hợp `js/script.js` (`type="module"`) với các hàm helper an toàn chuyển trạng thái active trên menu Sidebar, hiển thị phản hồi khi bấm nút `+ Thêm bài tập` và hỗ trợ chế độ nền tối `prefers-color-scheme: dark`.
 
 ## Minh họa mã nguồn
 
