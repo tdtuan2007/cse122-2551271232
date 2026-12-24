@@ -34,7 +34,7 @@ ex30/
 
 ```css
 .sidebar {
-    width: var(--sidebar-width);
+    width: 230px;
     flex-shrink: 0;
 }
 
