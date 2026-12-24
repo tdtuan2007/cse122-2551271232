@@ -1,5 +1,34 @@
 const paginationList = document.getElementById('student-pagination');
 
+const setNavDisabled = (item, isDisabled) => {
+    if (!item) {
+        return;
+    }
+    const link = item.querySelector('.page-link');
+    item.classList.toggle('disabled', isDisabled);
+    if (link) {
+        if (isDisabled) {
+            link.setAttribute('tabindex', '-1');
+            link.setAttribute('aria-disabled', 'true');
+        } else {
+            link.removeAttribute('tabindex');
+            link.removeAttribute('aria-disabled');
+        }
+    }
+};
+
+const syncPageItemState = (item, isCurrent) => {
+    const link = item.querySelector('.page-link');
+    item.classList.toggle('active', isCurrent);
+    if (link) {
+        if (isCurrent) {
+            link.setAttribute('aria-current', 'page');
+        } else {
+            link.removeAttribute('aria-current');
+        }
+    }
+};
+
 if (paginationList) {
     const pageItems = Array.from(paginationList.querySelectorAll('li[data-page]'));
     const prevItem = paginationList.querySelector('li[data-nav="prev"]');
@@ -7,40 +36,12 @@ if (paginationList) {
     const totalPages = pageItems.length;
     let currentPage = 1;
 
-    const setNavDisabled = (item, isDisabled) => {
-        if (!item) {
-            return;
-        }
-        const link = item.querySelector('.page-link');
-        item.classList.toggle('disabled', isDisabled);
-        if (link) {
-            if (isDisabled) {
-                link.setAttribute('tabindex', '-1');
-                link.setAttribute('aria-disabled', 'true');
-            } else {
-                link.removeAttribute('tabindex');
-                link.removeAttribute('aria-disabled');
-            }
-        }
-    };
-
     const setActivePage = (pageNum) => {
         currentPage = Math.max(1, Math.min(totalPages, pageNum));
-
         pageItems.forEach((item) => {
             const num = Number.parseInt(item.dataset.page, 10);
-            const isCurrent = num === currentPage;
-            const link = item.querySelector('.page-link');
-            item.classList.toggle('active', isCurrent);
-            if (link) {
-                if (isCurrent) {
-                    link.setAttribute('aria-current', 'page');
-                } else {
-                    link.removeAttribute('aria-current');
-                }
-            }
+            syncPageItemState(item, num === currentPage);
         });
-
         setNavDisabled(prevItem, currentPage === 1);
         setNavDisabled(nextItem, currentPage === totalPages);
     };
