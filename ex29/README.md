@@ -26,7 +26,7 @@ ex29/
 ## Tính năng & đặc tả giao diện
 
 - Khung thẻ `.card.shadow-sm > .card-body.p-7`, tiêu đề `Bảng kết quả học tập` bên trái và huy hiệu `.badge.badge-lg.theme-primary` *"Học kỳ 2 - 2026"* bên phải.
-- Bảng `.table.table-striped.table-hover.align-middle` bọc trong `.table-responsive`, đầu bảng `<thead data-bs-theme="dark">` gồm 6 cột (`#`, `Mã SV`, `Họ và tên`, `Lớp`, `Điểm TB`, `Trạng thái`) và 5 sinh viên đầy đủ theo đặc tả.
+- Bảng `.table.table-striped.table-hover.align-middle` bọc trong `.table-responsive` (đặt `min-width: 640px` trong `css/style.css` để cuộn ngang ở `375px`), đầu bảng `<thead data-bs-theme="dark">` gồm 6 cột (`#`, `Mã SV`, `Họ và tên`, `Lớp`, `Điểm TB`, `Trạng thái`) và 5 sinh viên đầy đủ theo đặc tả.
 - Thanh phân trang `.pagination.justify-content-center.mb-0` (`Trước`, `1`, `2`, `3`, `Sau`) tích hợp `js/script.js` (`type="module"`) chuyển đổi trạng thái `.active`, `aria-current="page"` và tự động bật/tắt `.disabled` ở 2 nút `Trước`/`Sau`.
 
 ## Minh họa mã nguồn
