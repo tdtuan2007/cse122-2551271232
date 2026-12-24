@@ -16,8 +16,6 @@ ex29/
 ├── index.html
 ├── css/
 │   └── style.css
-├── js/
-│   └── script.js
 └── images/
     ├── favicon.svg
     └── screenshot.png
@@ -27,7 +25,7 @@ ex29/
 
 - Khung thẻ `.card.shadow-sm > .card-body.p-7`, tiêu đề `Bảng kết quả học tập` bên trái và huy hiệu `.badge.badge-lg.theme-primary` *"Học kỳ 2 - 2026"* bên phải.
 - Bảng `.table.table-striped.table-hover.align-middle` bọc trong `.table-responsive` (đặt `min-width: 640px` trong `css/style.css` để cuộn ngang ở `375px`), đầu bảng `<thead data-bs-theme="dark">` gồm 6 cột (`#`, `Mã SV`, `Họ và tên`, `Lớp`, `Điểm TB`, `Trạng thái`) và 5 sinh viên đầy đủ theo đặc tả.
-- Thanh phân trang `.pagination.justify-content-center.mb-0` (`Trước`, `1`, `2`, `3`, `Sau`) tích hợp `js/script.js` (`type="module"`) với kiểm tra hợp lệ `Number.isInteger` và null-guard đầy đủ để cập nhật `.active`, `aria-current="page"` và bật/tắt `.disabled`.
+- Thanh phân trang `.pagination.justify-content-center.mb-0` (`Trước`, `1`, `2`, `3`, `Sau`) dùng `<script type="module">` ở cuối `index.html` (đúng cấu trúc chuẩn không tách thư mục `js/`) với kiểm tra hợp lệ `Number.isInteger` và null-guard đầy đủ để cập nhật `.active`, `aria-current="page"` và bật/tắt `.disabled`.
 
 ## Minh họa mã nguồn
 
@@ -75,3 +73,4 @@ cd cse122-2551271232
 - **Mã sinh viên**: 2551271232
 - **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
 - **Repository**: https://github.com/tdtuan2007/cse122-2551271232
+- **Ghi chú & Giấy phép**: Bài tập sử dụng Bootstrap `6.0.0-alpha.2` (phiên bản alpha theo đề cập nhật 10/12/2026); mã nguồn phát hành theo giấy phép **MIT** phục vụ học tập.
