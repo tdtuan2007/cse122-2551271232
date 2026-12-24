@@ -16,8 +16,6 @@ ex30/
 ├── index.html
 ├── css/
 │   └── style.css
-├── js/
-│   └── script.js
 └── images/
     ├── favicon.svg
     └── screenshot.png
@@ -28,7 +26,7 @@ ex30/
 - Khung toàn màn hình `.container-fluid.px-0 > .row.g-0.min-vh-100`.
 - Sidebar `aside.sidebar.bg-inverse.fg-white.p-5` (`width: 230px`) gồm tiêu đề `CSE.TLU Admin` và menu dọc 4 mục (`Tổng quan`, `Sinh viên`, `Bài tập`, `Báo cáo`).
 - Nội dung chính `main.col.p-7`: tiêu đề `Bảng điều khiển học phần Web`, nút `.btn-solid.theme-primary.btn-sm` *"+ Thêm bài tập"*, 4 thẻ KPI (`128`, `96`, `32`, `7.8`) với `.progress` cao `6px` (`--bs-progress-height: 6px`) và khối `Tiến độ theo chương` gồm 4 dòng với 4 huy hiệu màu (`Hoàn thành 100%`, `Đang học 85%`, `Đang học 70%`, `Mới mở 50%`).
-- Tích hợp `js/script.js` (`type="module"`) với các hàm helper an toàn chuyển trạng thái active trên menu Sidebar, hiển thị phản hồi khi bấm nút `+ Thêm bài tập` và hỗ trợ chế độ nền tối `prefers-color-scheme: dark`.
+- Tích hợp `<script type="module">` ở cuối `index.html` (đúng cấu trúc chuẩn không tách thư mục `js/`) với các hàm helper an toàn chuyển trạng thái active trên menu Sidebar, hiển thị phản hồi khi bấm nút `+ Thêm bài tập` và hỗ trợ chế độ nền tối `prefers-color-scheme: dark`.
 
 ## Minh họa mã nguồn
 
@@ -73,3 +71,4 @@ cd cse122-2551271232
 - **Mã sinh viên**: 2551271232
 - **Môn học**: CSE122 — Phát triển ứng dụng Web cơ bản
 - **Repository**: https://github.com/tdtuan2007/cse122-2551271232
+- **Ghi chú & Giấy phép**: Bài tập sử dụng Bootstrap `6.0.0-alpha.2` (phiên bản alpha theo đề cập nhật 10/12/2026); mã nguồn phát hành theo giấy phép **MIT** phục vụ học tập.
