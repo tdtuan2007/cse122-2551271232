@@ -37,14 +37,16 @@ ex28/
 
 ## Minh họa mã nguồn
 
-```html
-<div id="trinh" class="carousel carousel-overlay slide rounded overflow-hidden shadow" data-bs-autoplay="true">
-    <div class="carousel-inner">
-        <div class="carousel-item position-relative active">
-            <img src="images/1-vinh-ha-long.jpg" class="d-block w-100 carousel-photo" alt="Vịnh Hạ Long">
-        </div>
-    </div>
-</div>
+```js
+tabBtn.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        activateAdjacentTab(index, 1);
+    } else if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        activateAdjacentTab(index, -1);
+    }
+});
 ```
 
 ## Cài đặt (Installation)
@@ -69,7 +71,7 @@ cd cse122-2551271232
 
 - HTML5 (Semantic Tags, ARIA `tablist`/`tab`/`tabpanel`)
 - Bootstrap 6 (`6.0.0-alpha.2`, Carousel `scroll-snap`, Nav Pills & Tabs)
-- CSS3 (CSS Variables, Responsive)
+- CSS3 (CSS Variables, Responsive, `prefers-color-scheme: dark`) & JavaScript ES Module
 
 ## Tác giả (Author)
 
